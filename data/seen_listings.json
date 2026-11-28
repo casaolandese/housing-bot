@@ -17871,6 +17871,14 @@
     "title": "Tourniairestraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/tourniairestraat/room-2421129"
   },
+  "kamernet:2421151": {
+    "city": "Hoofddorp",
+    "first_seen": "2026-11-28T17:45:16+00:00",
+    "notified": false,
+    "price": 650,
+    "title": "Soderblomstraat, Hoofddorp",
+    "url": "https://kamernet.nl/en/for-rent/room-hoofddorp/soderblomstraat/room-2421151"
+  },
   "kamernet:2421154": {
     "city": "Amsterdam",
     "first_seen": "2026-11-27T00:06:22+00:00",
@@ -18318,5 +18326,93 @@
     "price": 950,
     "title": "Veerdijk, Wormer",
     "url": "https://kamernet.nl/en/for-rent/room-wormer/veerdijk/room-2421709"
+  },
+  "kamernet:2421715": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-28T17:45:16+00:00",
+    "notified": false,
+    "price": 1150,
+    "title": "Javastraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/javastraat/room-2421715"
+  },
+  "kamernet:2421724": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-28T17:45:16+00:00",
+    "notified": false,
+    "price": 1400,
+    "title": "Blasiusstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/blasiusstraat/room-2421724"
+  },
+  "kamernet:2421745": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-28T17:45:16+00:00",
+    "notified": false,
+    "price": 1500,
+    "title": "Prinseneiland, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/prinseneiland/room-2421745"
+  },
+  "kamernet:2421757": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-28T17:45:16+00:00",
+    "notified": false,
+    "price": 899,
+    "title": "Handmolen, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/handmolen/room-2421757"
+  },
+  "kamernet:2421761": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-28T17:45:16+00:00",
+    "notified": false,
+    "price": 850,
+    "title": "Waterlandplein, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/waterlandplein/room-2421761"
+  },
+  "kamernet:2421769": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-28T17:45:16+00:00",
+    "notified": false,
+    "price": 800,
+    "title": "Spakenburgstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/spakenburgstraat/room-2421769"
+  },
+  "kamernet:2421772": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-28T17:45:16+00:00",
+    "notified": false,
+    "price": 850,
+    "title": "IJburglaan, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/ijburglaan/room-2421772"
+  },
+  "kamernet:2421774": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-28T17:45:16+00:00",
+    "notified": false,
+    "price": 1350,
+    "title": "Spuistraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/spuistraat/room-2421774"
+  },
+  "kamernet:2421775": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-28T17:45:16+00:00",
+    "notified": false,
+    "price": 1400,
+    "title": "Stromarkt, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/stromarkt/room-2421775"
+  },
+  "kamernet:2421777": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-28T17:45:16+00:00",
+    "notified": false,
+    "price": 800,
+    "title": "Sam van Houtenstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/sam-van-houtenstraat/room-2421777"
+  },
+  "kamernet:2421778": {
+    "city": "Hilversum",
+    "first_seen": "2026-11-28T17:45:16+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Hilvertsweg, Hilversum",
+    "url": "https://kamernet.nl/en/for-rent/room-hilversum/hilvertsweg/room-2421778"
   }
 }
