@@ -18135,6 +18135,14 @@
     "title": "Rustenburgerstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/rustenburgerstraat/room-2421514"
   },
+  "kamernet:2421530": {
+    "city": "Hilversum",
+    "first_seen": "2026-11-29T20:59:20+00:00",
+    "notified": false,
+    "price": 675,
+    "title": "Herenstraat, Hilversum",
+    "url": "https://kamernet.nl/en/for-rent/room-hilversum/herenstraat/room-2421530"
+  },
   "kamernet:2421545": {
     "city": "Utrecht",
     "first_seen": "2026-11-27T18:24:07+00:00",
@@ -18359,6 +18367,14 @@
     "title": "Handmolen, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/handmolen/room-2421757"
   },
+  "kamernet:2421759": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-29T20:59:20+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Balboastraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/balboastraat/room-2421759"
+  },
   "kamernet:2421761": {
     "city": "Amsterdam",
     "first_seen": "2026-11-28T17:45:16+00:00",
@@ -18526,5 +18542,45 @@
     "price": 1400,
     "title": "De Boelelaan, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/de-boelelaan/room-2421880"
+  },
+  "kamernet:2421895": {
+    "city": "Hilversum",
+    "first_seen": "2026-11-29T20:59:20+00:00",
+    "notified": false,
+    "price": 695,
+    "title": "Zilvermeeuwstraat, Hilversum",
+    "url": "https://kamernet.nl/en/for-rent/room-hilversum/zilvermeeuwstraat/room-2421895"
+  },
+  "kamernet:2421904": {
+    "city": "Amstelveen",
+    "first_seen": "2026-11-29T20:59:20+00:00",
+    "notified": false,
+    "price": 1200,
+    "title": "Spurgeonlaan, Amstelveen",
+    "url": "https://kamernet.nl/en/for-rent/room-amstelveen/spurgeonlaan/room-2421904"
+  },
+  "kamernet:2421905": {
+    "city": "Amstelveen",
+    "first_seen": "2026-11-29T20:59:20+00:00",
+    "notified": false,
+    "price": 1000,
+    "title": "Spurgeonlaan, Amstelveen",
+    "url": "https://kamernet.nl/en/for-rent/room-amstelveen/spurgeonlaan/room-2421905"
+  },
+  "kamernet:2421914": {
+    "city": "Utrecht",
+    "first_seen": "2026-11-29T20:59:20+00:00",
+    "notified": false,
+    "price": 800,
+    "title": "Vuurvlindersingel, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/vuurvlindersingel/room-2421914"
+  },
+  "kamernet:2421924": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-29T20:59:20+00:00",
+    "notified": false,
+    "price": 1400,
+    "title": "Singel, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/singel/room-2421924"
   }
 }
