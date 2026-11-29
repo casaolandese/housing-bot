@@ -18415,6 +18415,46 @@
     "title": "Hilvertsweg, Hilversum",
     "url": "https://kamernet.nl/en/for-rent/room-hilversum/hilvertsweg/room-2421778"
   },
+  "kamernet:2421788": {
+    "city": "Woerden",
+    "first_seen": "2026-11-29T12:42:33+00:00",
+    "notified": false,
+    "price": 650,
+    "title": "Hoge Rijndijk, Woerden",
+    "url": "https://kamernet.nl/en/for-rent/room-woerden/hoge-rijndijk/room-2421788"
+  },
+  "kamernet:2421789": {
+    "city": "Utrecht",
+    "first_seen": "2026-11-29T12:42:33+00:00",
+    "notified": false,
+    "price": 900,
+    "title": "Balderikstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/balderikstraat/room-2421789"
+  },
+  "kamernet:2421801": {
+    "city": "Abcoude",
+    "first_seen": "2026-11-29T12:42:33+00:00",
+    "notified": false,
+    "price": 675,
+    "title": "Waardassackerstraat, Abcoude",
+    "url": "https://kamernet.nl/en/for-rent/room-abcoude/waardassackerstraat/room-2421801"
+  },
+  "kamernet:2421802": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-29T12:42:33+00:00",
+    "notified": false,
+    "price": 1250,
+    "title": "Raphael Lemkinstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/raphael-lemkinstraat/room-2421802"
+  },
+  "kamernet:2421808": {
+    "city": "Amstelveen",
+    "first_seen": "2026-11-29T12:42:33+00:00",
+    "notified": false,
+    "price": 1100,
+    "title": "Groenhof, Amstelveen",
+    "url": "https://kamernet.nl/en/for-rent/room-amstelveen/groenhof/room-2421808"
+  },
   "kamernet:2421822": {
     "city": "Utrecht",
     "first_seen": "2026-11-28T22:59:35+00:00",
@@ -18423,6 +18463,14 @@
     "title": "Korfoedreef, Utrecht",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/korfoedreef/room-2421822"
   },
+  "kamernet:2421823": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-29T12:42:33+00:00",
+    "notified": false,
+    "price": 600,
+    "title": "Westerdoksdijk, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/westerdoksdijk/room-2421823"
+  },
   "kamernet:2421832": {
     "city": "Hoofddorp",
     "first_seen": "2026-11-28T22:59:35+00:00",
@@ -18430,5 +18478,53 @@
     "price": 1300,
     "title": "Nijverheidsstraat, Hoofddorp",
     "url": "https://kamernet.nl/en/for-rent/room-hoofddorp/nijverheidsstraat/room-2421832"
+  },
+  "kamernet:2421835": {
+    "city": "Hoofddorp",
+    "first_seen": "2026-11-29T12:42:33+00:00",
+    "notified": false,
+    "price": 1000,
+    "title": "Haringvliet, Hoofddorp",
+    "url": "https://kamernet.nl/en/for-rent/room-hoofddorp/haringvliet/room-2421835"
+  },
+  "kamernet:2421853": {
+    "city": "Diemen",
+    "first_seen": "2026-11-29T12:42:33+00:00",
+    "notified": false,
+    "price": 1200,
+    "title": "Roggekamp, Diemen",
+    "url": "https://kamernet.nl/en/for-rent/room-diemen/roggekamp/room-2421853"
+  },
+  "kamernet:2421865": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-29T12:42:33+00:00",
+    "notified": false,
+    "price": 875,
+    "title": "Hogevecht, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hogevecht/room-2421865"
+  },
+  "kamernet:2421866": {
+    "city": "Almere",
+    "first_seen": "2026-11-29T12:42:33+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Workumstraat, Almere",
+    "url": "https://kamernet.nl/en/for-rent/room-almere/workumstraat/room-2421866"
+  },
+  "kamernet:2421873": {
+    "city": "Utrecht",
+    "first_seen": "2026-11-29T12:42:33+00:00",
+    "notified": false,
+    "price": 600,
+    "title": "Hasebroekstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/hasebroekstraat/room-2421873"
+  },
+  "kamernet:2421880": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-29T12:42:33+00:00",
+    "notified": false,
+    "price": 1400,
+    "title": "De Boelelaan, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/de-boelelaan/room-2421880"
   }
 }
