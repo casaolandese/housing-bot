@@ -12607,6 +12607,14 @@
     "title": "Bilderdijkstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bilderdijkstraat/room-2415014"
   },
+  "kamernet:2415018": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-30T12:22:08+00:00",
+    "notified": false,
+    "price": 800,
+    "title": "Bilderdijkstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bilderdijkstraat/room-2415018"
+  },
   "kamernet:2415021": {
     "city": "Amsterdam",
     "first_seen": "2026-10-29T14:41:27+00:00",
@@ -18231,6 +18239,14 @@
     "title": "Comeniusstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/comeniusstraat/room-2421597"
   },
+  "kamernet:2421599": {
+    "city": "Utrecht",
+    "first_seen": "2026-11-30T12:22:08+00:00",
+    "notified": false,
+    "price": 1250,
+    "title": "Van Limburg Stirumstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/van-limburg-stirumstraat/room-2421599"
+  },
   "kamernet:2421601": {
     "city": "Diemen",
     "first_seen": "2026-11-27T18:24:07+00:00",
@@ -18350,6 +18366,14 @@
     "price": 1400,
     "title": "Blasiusstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/blasiusstraat/room-2421724"
+  },
+  "kamernet:2421730": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-30T12:22:08+00:00",
+    "notified": false,
+    "price": 1750,
+    "title": "Spuistraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/spuistraat/room-2421730"
   },
   "kamernet:2421745": {
     "city": "Amsterdam",
@@ -18583,6 +18607,54 @@
     "title": "Singel, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/singel/room-2421924"
   },
+  "kamernet:2421943": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-30T12:22:08+00:00",
+    "notified": false,
+    "price": 1150,
+    "title": "Jollemanhof, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/jollemanhof/room-2421943"
+  },
+  "kamernet:2421944": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-30T12:22:08+00:00",
+    "notified": false,
+    "price": 1600,
+    "title": "President Kennedylaan, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/president-kennedylaan/room-2421944"
+  },
+  "kamernet:2421952": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-30T12:22:08+00:00",
+    "notified": false,
+    "price": 800,
+    "title": "Sam van Houtenstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/sam-van-houtenstraat/room-2421952"
+  },
+  "kamernet:2421963": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-30T12:22:08+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Overschiestraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/overschiestraat/room-2421963"
+  },
+  "kamernet:2422007": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-30T12:22:08+00:00",
+    "notified": false,
+    "price": 900,
+    "title": "Pieter Postsingel, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/pieter-postsingel/room-2422007"
+  },
+  "kamernet:2422008": {
+    "city": "Utrecht",
+    "first_seen": "2026-11-30T12:22:08+00:00",
+    "notified": false,
+    "price": 700,
+    "title": "Jan Pieterszoon Coenstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/jan-pieterszoon-coenstraat/room-2422008"
+  },
   "kamernet:2422015": {
     "city": "Zeist",
     "first_seen": "2026-11-30T02:39:00+00:00",
@@ -18598,5 +18670,45 @@
     "price": 1200,
     "title": "Wijnand Nuijenstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/wijnand-nuijenstraat/room-2422021"
+  },
+  "kamernet:2422044": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-30T12:22:08+00:00",
+    "notified": false,
+    "price": 1150,
+    "title": "Markelerbergpad, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/markelerbergpad/room-2422044"
+  },
+  "kamernet:2422045": {
+    "city": "Naarden",
+    "first_seen": "2026-11-30T12:22:08+00:00",
+    "notified": false,
+    "price": 1500,
+    "title": "Kolonel Palmstraat, Naarden",
+    "url": "https://kamernet.nl/en/for-rent/room-naarden/kolonel-palmstraat/room-2422045"
+  },
+  "kamernet:2422058": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-30T12:22:08+00:00",
+    "notified": false,
+    "price": 996,
+    "title": "De Clercqstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/de-clercqstraat/room-2422058"
+  },
+  "kamernet:2422061": {
+    "city": "Amsterdam",
+    "first_seen": "2026-11-30T12:22:08+00:00",
+    "notified": false,
+    "price": 1450,
+    "title": "Bart van der Leckplantsoen, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bart-van-der-leckplantsoen/room-2422061"
+  },
+  "kamernet:2422089": {
+    "city": "Hoofddorp",
+    "first_seen": "2026-11-30T12:22:08+00:00",
+    "notified": false,
+    "price": 700,
+    "title": "Westhove, Hoofddorp",
+    "url": "https://kamernet.nl/en/for-rent/room-hoofddorp/westhove/room-2422089"
   }
 }
