@@ -19694,5 +19694,61 @@
     "price": 1000,
     "title": "Ophemerthof, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/ophemerthof/room-2423136"
+  },
+  "kamernet:2423161": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-04T09:49:19+00:00",
+    "notified": false,
+    "price": 195,
+    "title": "Bijlmerdreef, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bijlmerdreef/room-2423161"
+  },
+  "kamernet:2423169": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-04T09:49:19+00:00",
+    "notified": false,
+    "price": 525,
+    "title": "Livingstonelaan, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/livingstonelaan/room-2423169"
+  },
+  "kamernet:2423173": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-04T09:49:19+00:00",
+    "notified": false,
+    "price": 900,
+    "title": "Ophemerthof, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/ophemerthof/room-2423173"
+  },
+  "kamernet:2423180": {
+    "city": "Hilversum",
+    "first_seen": "2026-12-04T09:49:19+00:00",
+    "notified": false,
+    "price": 695,
+    "title": "Achterom, Hilversum",
+    "url": "https://kamernet.nl/en/for-rent/room-hilversum/achterom/room-2423180"
+  },
+  "kamernet:2423193": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-04T09:49:19+00:00",
+    "notified": false,
+    "price": 1350,
+    "title": "Uitgeeststraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/uitgeeststraat/room-2423193"
+  },
+  "kamernet:2423208": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-04T09:49:19+00:00",
+    "notified": false,
+    "price": 897,
+    "title": "Daelwijcklaan, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/daelwijcklaan/room-2423208"
+  },
+  "kamernet:2423226": {
+    "city": "Badhoevedorp",
+    "first_seen": "2026-12-04T09:49:19+00:00",
+    "notified": false,
+    "price": 1000,
+    "title": "Rietvinkstraat, Badhoevedorp",
+    "url": "https://kamernet.nl/en/for-rent/room-badhoevedorp/rietvinkstraat/room-2423226"
   }
 }
