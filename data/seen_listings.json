@@ -20007,6 +20007,22 @@
     "title": "Wigbolt Ripperdastraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/wigbolt-ripperdastraat/room-2423422"
   },
+  "kamernet:2423427": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-05T18:28:01+00:00",
+    "notified": false,
+    "price": 999,
+    "title": "Seringstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/seringstraat/room-2423427"
+  },
+  "kamernet:2423435": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T18:28:01+00:00",
+    "notified": false,
+    "price": 585,
+    "title": "Oetgensdwarsstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/oetgensdwarsstraat/room-2423435"
+  },
   "kamernet:2423437": {
     "city": "Amsterdam",
     "first_seen": "2026-12-05T09:42:00+00:00",
@@ -20014,5 +20030,117 @@
     "price": 1200,
     "title": "Overveenstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/overveenstraat/room-2423437"
+  },
+  "kamernet:2423439": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T18:28:01+00:00",
+    "notified": false,
+    "price": 837,
+    "title": "Amerbos, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/amerbos/room-2423439"
+  },
+  "kamernet:2423469": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T18:28:01+00:00",
+    "notified": false,
+    "price": 870,
+    "title": "Bart van der Leckplantsoen, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bart-van-der-leckplantsoen/room-2423469"
+  },
+  "kamernet:2423470": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T18:28:01+00:00",
+    "notified": false,
+    "price": 899,
+    "title": "Handmolen, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/handmolen/room-2423470"
+  },
+  "kamernet:2423471": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T18:28:01+00:00",
+    "notified": false,
+    "price": 799,
+    "title": "Waterlandplein, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/waterlandplein/room-2423471"
+  },
+  "kamernet:2423478": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T18:28:01+00:00",
+    "notified": false,
+    "price": 1000,
+    "title": "Jan den Haenstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/jan-den-haenstraat/room-2423478"
+  },
+  "kamernet:2423479": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T18:28:01+00:00",
+    "notified": false,
+    "price": 1350,
+    "title": "Piet Heinkade, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/piet-heinkade/room-2423479"
+  },
+  "kamernet:2423486": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T18:28:01+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Pijnackerstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/pijnackerstraat/room-2423486"
+  },
+  "kamernet:2423512": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T18:28:01+00:00",
+    "notified": false,
+    "price": 1100,
+    "title": "President Allendelaan, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/president-allendelaan/room-2423512"
+  },
+  "kamernet:2423529": {
+    "city": "Hilversum",
+    "first_seen": "2026-12-05T18:28:01+00:00",
+    "notified": false,
+    "price": 695,
+    "title": "Jan van der Heijdenstraat, Hilversum",
+    "url": "https://kamernet.nl/en/for-rent/room-hilversum/jan-van-der-heijdenstraat/room-2423529"
+  },
+  "kamernet:2423535": {
+    "city": "De Bilt",
+    "first_seen": "2026-12-05T18:28:01+00:00",
+    "notified": false,
+    "price": 950,
+    "title": "Noordweg, De Bilt",
+    "url": "https://kamernet.nl/en/for-rent/room-de-bilt/noordweg/room-2423535"
+  },
+  "kamernet:2423544": {
+    "city": "Zaandam",
+    "first_seen": "2026-12-05T18:28:01+00:00",
+    "notified": false,
+    "price": 700,
+    "title": "Opera, Zaandam",
+    "url": "https://kamernet.nl/en/for-rent/room-zaandam/opera/room-2423544"
+  },
+  "kamernet:2423548": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T18:28:01+00:00",
+    "notified": false,
+    "price": 950,
+    "title": "Jollemanhof, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/jollemanhof/room-2423548"
+  },
+  "kamernet:2423552": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T18:28:01+00:00",
+    "notified": false,
+    "price": 1400,
+    "title": "Leiduinstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/leiduinstraat/room-2423552"
+  },
+  "kamernet:2423561": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T18:28:01+00:00",
+    "notified": false,
+    "price": 1200,
+    "title": "Ben van Meerendonkstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/ben-van-meerendonkstraat/room-2423561"
   }
 }
