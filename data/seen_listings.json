@@ -14103,6 +14103,14 @@
     "title": "Wagenweg, Katwoude",
     "url": "https://kamernet.nl/en/for-rent/room-katwoude/wagenweg/room-2416643"
   },
+  "kamernet:2416650": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T09:42:00+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Wannepad, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/wannepad/room-2416650"
+  },
   "kamernet:2416651": {
     "city": "Amsterdam",
     "first_seen": "2026-11-05T18:55:24+00:00",
@@ -19942,5 +19950,69 @@
     "price": 750,
     "title": "Overschiestraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/overschiestraat/room-2423378"
+  },
+  "kamernet:2423389": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T09:42:00+00:00",
+    "notified": false,
+    "price": 900,
+    "title": "Ophemerthof, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/ophemerthof/room-2423389"
+  },
+  "kamernet:2423403": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T09:42:00+00:00",
+    "notified": false,
+    "price": 995,
+    "title": "Rosa Manusstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/rosa-manusstraat/room-2423403"
+  },
+  "kamernet:2423404": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T09:42:00+00:00",
+    "notified": false,
+    "price": 1095,
+    "title": "Wolbrantskerkweg, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/wolbrantskerkweg/room-2423404"
+  },
+  "kamernet:2423406": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T09:42:00+00:00",
+    "notified": false,
+    "price": 1050,
+    "title": "Melis Stokehof, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/melis-stokehof/room-2423406"
+  },
+  "kamernet:2423412": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-05T09:42:00+00:00",
+    "notified": false,
+    "price": 745,
+    "title": "St.-Ludgerusstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/st-ludgerusstraat/room-2423412"
+  },
+  "kamernet:2423418": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T09:42:00+00:00",
+    "notified": false,
+    "price": 1223,
+    "title": "Oeverpad, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/oeverpad/room-2423418"
+  },
+  "kamernet:2423422": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T09:42:00+00:00",
+    "notified": false,
+    "price": 1150,
+    "title": "Wigbolt Ripperdastraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/wigbolt-ripperdastraat/room-2423422"
+  },
+  "kamernet:2423437": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-05T09:42:00+00:00",
+    "notified": false,
+    "price": 1200,
+    "title": "Overveenstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/overveenstraat/room-2423437"
   }
 }
