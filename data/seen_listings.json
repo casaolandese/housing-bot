@@ -20270,5 +20270,13 @@
     "price": 650,
     "title": "Ploeganker, Almere",
     "url": "https://kamernet.nl/en/for-rent/room-almere/ploeganker/room-2423759"
+  },
+  "kamernet:2423830": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-06T23:19:10+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Krimpertplein, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/krimpertplein/room-2423830"
   }
 }
