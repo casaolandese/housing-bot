@@ -20278,5 +20278,13 @@
     "price": 750,
     "title": "Krimpertplein, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/krimpertplein/room-2423830"
+  },
+  "kamernet:2423855": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-07T04:22:52+00:00",
+    "notified": false,
+    "price": 1000,
+    "title": "Korfoedreef, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/korfoedreef/room-2423855"
   }
 }
