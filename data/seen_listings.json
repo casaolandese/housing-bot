@@ -471,6 +471,22 @@
     "title": "Marshalllaan, Utrecht",
     "url": "https://directwonen.nl/huurwoningen-huren/utrecht/marshalllaan/kamer-524543"
   },
+  "directwonen:524987": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-08T04:59:49+00:00",
+    "notified": false,
+    "price": 1550,
+    "title": "1E Delistraat, Utrecht",
+    "url": "https://directwonen.nl/huurwoningen-huren/utrecht/1e-delistraat/studio-524987"
+  },
+  "directwonen:525010": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-08T04:59:49+00:00",
+    "notified": true,
+    "price": 892,
+    "title": "Koekoekstraat, Utrecht",
+    "url": "https://directwonen.nl/huurwoningen-huren/utrecht/koekoekstraat/studio-525010"
+  },
   "kamernet:1698558": {
     "city": "Hilversum",
     "first_seen": "2026-08-24T14:26:50+00:00",
@@ -20439,6 +20455,14 @@
     "title": "Hoogte Kadijk, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hoogte-kadijk/room-2423892"
   },
+  "kamernet:2423896": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-08T04:59:49+00:00",
+    "notified": false,
+    "price": 1340,
+    "title": "Amstelveenseweg, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/amstelveenseweg/room-2423896"
+  },
   "kamernet:2423902": {
     "city": "Amsterdam",
     "first_seen": "2026-12-07T16:02:09+00:00",
@@ -20542,5 +20566,29 @@
     "price": 925,
     "title": "Kraaienplein, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/kraaienplein/room-2424026"
+  },
+  "kamernet:2424065": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-08T04:59:49+00:00",
+    "notified": false,
+    "price": 799,
+    "title": "Waterlandplein, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/waterlandplein/room-2424065"
+  },
+  "kamernet:2424088": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-08T04:59:49+00:00",
+    "notified": false,
+    "price": 1750,
+    "title": "Herengracht, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/herengracht/room-2424088"
+  },
+  "kamernet:2424099": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-08T04:59:49+00:00",
+    "notified": false,
+    "price": 875,
+    "title": "Bellamystraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/bellamystraat/room-2424099"
   }
 }
