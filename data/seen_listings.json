@@ -20279,6 +20279,14 @@
     "title": "Zeezigt, Diemen",
     "url": "https://kamernet.nl/en/for-rent/room-diemen/zeezigt/room-2423700"
   },
+  "kamernet:2423722": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-09T02:08:22+00:00",
+    "notified": false,
+    "price": 950,
+    "title": "Loenermark, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/loenermark/room-2423722"
+  },
   "kamernet:2423741": {
     "city": "Utrecht",
     "first_seen": "2026-12-06T17:04:48+00:00",
@@ -20759,6 +20767,14 @@
     "title": "Le Mairekade, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/le-mairekade/room-2424268"
   },
+  "kamernet:2424315": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-09T02:08:22+00:00",
+    "notified": false,
+    "price": 1100,
+    "title": "Zacharias Jansestraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/zacharias-jansestraat/room-2424315"
+  },
   "kamernet:2424323": {
     "city": "Amsterdam",
     "first_seen": "2026-12-08T16:33:38+00:00",
@@ -20790,5 +20806,53 @@
     "price": 1000,
     "title": "Houdringe, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/houdringe/room-2424335"
+  },
+  "kamernet:2424342": {
+    "city": "Nieuwegein",
+    "first_seen": "2026-12-09T02:08:22+00:00",
+    "notified": false,
+    "price": 450,
+    "title": "Stevensgaarde, Nieuwegein",
+    "url": "https://kamernet.nl/en/for-rent/room-nieuwegein/stevensgaarde/room-2424342"
+  },
+  "kamernet:2424371": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-09T02:08:22+00:00",
+    "notified": false,
+    "price": 1250,
+    "title": "Stromarkt, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/stromarkt/room-2424371"
+  },
+  "kamernet:2424374": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-09T02:08:22+00:00",
+    "notified": false,
+    "price": 1600,
+    "title": "Stromarkt, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/stromarkt/room-2424374"
+  },
+  "kamernet:2424410": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-09T02:08:22+00:00",
+    "notified": false,
+    "price": 1500,
+    "title": "Karthuizersstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/karthuizersstraat/room-2424410"
+  },
+  "kamernet:2424432": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-09T02:08:22+00:00",
+    "notified": false,
+    "price": 1200,
+    "title": "Haarlemmermeerstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/haarlemmermeerstraat/room-2424432"
+  },
+  "kamernet:2424443": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-09T02:08:22+00:00",
+    "notified": false,
+    "price": 948,
+    "title": "Oudezijds Voorburgwal, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/oudezijds-voorburgwal/room-2424443"
   }
 }
