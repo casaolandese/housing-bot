@@ -18631,6 +18631,14 @@
     "title": "Raphael Lemkinstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/raphael-lemkinstraat/room-2421802"
   },
+  "kamernet:2421803": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-10T05:36:19+00:00",
+    "notified": false,
+    "price": 950,
+    "title": "Bilderdijkkade, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bilderdijkkade/room-2421803"
+  },
   "kamernet:2421808": {
     "city": "Amstelveen",
     "first_seen": "2026-11-29T12:42:33+00:00",
@@ -20975,6 +20983,14 @@
     "title": "Logger, Amstelveen",
     "url": "https://kamernet.nl/en/for-rent/room-amstelveen/logger/room-2424510"
   },
+  "kamernet:2424521": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-10T05:36:19+00:00",
+    "notified": false,
+    "price": 1500,
+    "title": "Nedersticht, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/nedersticht/room-2424521"
+  },
   "kamernet:2424528": {
     "city": "Amsterdam",
     "first_seen": "2026-12-09T14:53:43+00:00",
@@ -21022,5 +21038,45 @@
     "price": 1350,
     "title": "Eef Kamerbeekstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/eef-kamerbeekstraat/room-2424594"
+  },
+  "kamernet:2424612": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-10T05:36:19+00:00",
+    "notified": false,
+    "price": 1000,
+    "title": "Nicolaas Beetsstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/nicolaas-beetsstraat/room-2424612"
+  },
+  "kamernet:2424626": {
+    "city": "Hoofddorp",
+    "first_seen": "2026-12-10T05:36:19+00:00",
+    "notified": false,
+    "price": 850,
+    "title": "Simonszand, Hoofddorp",
+    "url": "https://kamernet.nl/en/for-rent/room-hoofddorp/simonszand/room-2424626"
+  },
+  "kamernet:2424650": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-10T05:36:19+00:00",
+    "notified": false,
+    "price": 1200,
+    "title": "Elisabeth Boddaertstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/elisabeth-boddaertstraat/room-2424650"
+  },
+  "kamernet:2424704": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-10T05:36:19+00:00",
+    "notified": false,
+    "price": 960,
+    "title": "Korfoedreef, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/korfoedreef/room-2424704"
+  },
+  "kamernet:2424750": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-10T05:36:19+00:00",
+    "notified": false,
+    "price": 900,
+    "title": "Sweder van Zuylenweg, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/sweder-van-zuylenweg/room-2424750"
   }
 }
