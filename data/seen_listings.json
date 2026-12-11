@@ -18927,6 +18927,14 @@
     "title": "Douglaslaan, Bosch en Duin",
     "url": "https://kamernet.nl/en/for-rent/room-bosch-en-duin/douglaslaan/room-2422183"
   },
+  "kamernet:2422193": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-11T11:04:53+00:00",
+    "notified": true,
+    "price": 806,
+    "title": "subtent student room",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/cambridgelaan/room-2422193"
+  },
   "kamernet:2422201": {
     "city": "Amsterdam",
     "first_seen": "2026-12-01T20:52:08+00:00",
@@ -20799,6 +20807,14 @@
     "title": "Bijlmerdreef, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bijlmerdreef/room-2424323"
   },
+  "kamernet:2424325": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-11T11:04:53+00:00",
+    "notified": false,
+    "price": 1500,
+    "title": "Grootzeil, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/grootzeil/room-2424325"
+  },
   "kamernet:2424327": {
     "city": "Zaandam",
     "first_seen": "2026-12-08T16:33:38+00:00",
@@ -21375,6 +21391,22 @@
     "title": "Eef Kamerbeekstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/eef-kamerbeekstraat/room-2424928"
   },
+  "kamernet:2424949": {
+    "city": "Zaandam",
+    "first_seen": "2026-12-11T11:04:53+00:00",
+    "notified": false,
+    "price": 850,
+    "title": "Veeringstraat, Zaandam",
+    "url": "https://kamernet.nl/en/for-rent/room-zaandam/veeringstraat/room-2424949"
+  },
+  "kamernet:2424953": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-11T11:04:53+00:00",
+    "notified": false,
+    "price": 999,
+    "title": "Seringstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/seringstraat/room-2424953"
+  },
   "kamernet:2424957": {
     "city": "Haarlem",
     "first_seen": "2026-12-10T21:21:48+00:00",
@@ -21382,5 +21414,69 @@
     "price": 650,
     "title": "Voorzorgstraat, Haarlem",
     "url": "https://kamernet.nl/en/for-rent/room-haarlem/voorzorgstraat/room-2424957"
+  },
+  "kamernet:2424972": {
+    "city": "Amstelveen",
+    "first_seen": "2026-12-11T11:04:53+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Grote Beer, Amstelveen",
+    "url": "https://kamernet.nl/en/for-rent/room-amstelveen/grote-beer/room-2424972"
+  },
+  "kamernet:2424975": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-11T11:04:53+00:00",
+    "notified": false,
+    "price": 925,
+    "title": "Bart Poesiatstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bart-poesiatstraat/room-2424975"
+  },
+  "kamernet:2424978": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-11T11:04:53+00:00",
+    "notified": false,
+    "price": 700,
+    "title": "Leenhofstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/leenhofstraat/room-2424978"
+  },
+  "kamernet:2424984": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-11T11:04:53+00:00",
+    "notified": false,
+    "price": 886,
+    "title": "Vaartscherijnstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/vaartscherijnstraat/room-2424984"
+  },
+  "kamernet:2424989": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-11T11:04:53+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Anna Boleyndreef, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/anna-boleyndreef/room-2424989"
+  },
+  "kamernet:2424992": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-11T11:04:53+00:00",
+    "notified": false,
+    "price": 995,
+    "title": "Rosa Manusstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/rosa-manusstraat/room-2424992"
+  },
+  "kamernet:2425007": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-11T11:04:53+00:00",
+    "notified": false,
+    "price": 1280,
+    "title": "De Boelelaan, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/de-boelelaan/room-2425007"
+  },
+  "kamernet:2425066": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-11T11:04:53+00:00",
+    "notified": false,
+    "price": 1150,
+    "title": "Markelerbergpad, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/markelerbergpad/room-2425066"
   }
 }
