@@ -21478,5 +21478,85 @@
     "price": 1150,
     "title": "Markelerbergpad, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/markelerbergpad/room-2425066"
+  },
+  "kamernet:2425081": {
+    "city": "Nieuwegein",
+    "first_seen": "2026-12-12T04:09:46+00:00",
+    "notified": false,
+    "price": 950,
+    "title": "Stootvalk, Nieuwegein",
+    "url": "https://kamernet.nl/en/for-rent/room-nieuwegein/stootvalk/room-2425081"
+  },
+  "kamernet:2425082": {
+    "city": "Nieuwegein",
+    "first_seen": "2026-12-12T04:09:46+00:00",
+    "notified": false,
+    "price": 1000,
+    "title": "Stootvalk, Nieuwegein",
+    "url": "https://kamernet.nl/en/for-rent/room-nieuwegein/stootvalk/room-2425082"
+  },
+  "kamernet:2425091": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-12T04:09:46+00:00",
+    "notified": false,
+    "price": 345,
+    "title": "Marislaan, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/marislaan/room-2425091"
+  },
+  "kamernet:2425111": {
+    "city": "Houten",
+    "first_seen": "2026-12-12T04:09:46+00:00",
+    "notified": false,
+    "price": 450,
+    "title": "Schijfmos, Houten",
+    "url": "https://kamernet.nl/en/for-rent/room-houten/schijfmos/room-2425111"
+  },
+  "kamernet:2425120": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-12T04:09:46+00:00",
+    "notified": false,
+    "price": 825,
+    "title": "Wageningseberg, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/wageningseberg/room-2425120"
+  },
+  "kamernet:2425140": {
+    "city": "Haarlem",
+    "first_seen": "2026-12-12T04:09:46+00:00",
+    "notified": false,
+    "price": 650,
+    "title": "Freudstraat, Haarlem",
+    "url": "https://kamernet.nl/en/for-rent/room-haarlem/freudstraat/room-2425140"
+  },
+  "kamernet:2425174": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-12T04:09:46+00:00",
+    "notified": false,
+    "price": 999,
+    "title": "St.-Ludgerusstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/st-ludgerusstraat/room-2425174"
+  },
+  "kamernet:2425179": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-12T04:09:46+00:00",
+    "notified": false,
+    "price": 1600,
+    "title": "Stromarkt, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/stromarkt/room-2425179"
+  },
+  "kamernet:2425185": {
+    "city": "Zwanenburg",
+    "first_seen": "2026-12-12T04:09:46+00:00",
+    "notified": false,
+    "price": 875,
+    "title": "Friedalaan, Zwanenburg",
+    "url": "https://kamernet.nl/en/for-rent/room-zwanenburg/friedalaan/room-2425185"
+  },
+  "kamernet:2425187": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-12T04:09:46+00:00",
+    "notified": false,
+    "price": 1300,
+    "title": "Teldershof, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/teldershof/room-2425187"
   }
 }
