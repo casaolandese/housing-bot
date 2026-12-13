@@ -21719,6 +21719,30 @@
     "title": "Lange Jufferstraat, Utrecht",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/lange-jufferstraat/room-2425329"
   },
+  "kamernet:2425358": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 995,
+    "title": "Langswater, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/langswater/room-2425358"
+  },
+  "kamernet:2425364": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 880,
+    "title": "Plesmanlaan, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/plesmanlaan/room-2425364"
+  },
+  "kamernet:2425377": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 500,
+    "title": "Louwesweg, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/louwesweg/room-2425377"
+  },
   "kamernet:2425379": {
     "city": "Utrecht",
     "first_seen": "2026-12-13T08:14:19+00:00",
@@ -21734,5 +21758,149 @@
     "price": 880,
     "title": "Korfoedreef, Utrecht",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/korfoedreef/room-2425382"
+  },
+  "kamernet:2425383": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 600,
+    "title": "Kinkerstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/kinkerstraat/room-2425383"
+  },
+  "kamernet:2425390": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 650,
+    "title": "Pionstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/pionstraat/room-2425390"
+  },
+  "kamernet:2425403": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 870,
+    "title": "Marco Pololaan, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/marco-pololaan/room-2425403"
+  },
+  "kamernet:2425417": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 890,
+    "title": "Oranjerivierdreef, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/oranjerivierdreef/room-2425417"
+  },
+  "kamernet:2425442": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 1000,
+    "title": "Johan Coltermanpad, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/johan-coltermanpad/room-2425442"
+  },
+  "kamernet:2425455": {
+    "city": "Duivendrecht",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 890,
+    "title": "Korenbloemstraat, Duivendrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-duivendrecht/korenbloemstraat/room-2425455"
+  },
+  "kamernet:2425458": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 1350,
+    "title": "Bijlmerdreef, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bijlmerdreef/room-2425458"
+  },
+  "kamernet:2425466": {
+    "city": "Almere",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Duke Ellingtonstraat, Almere",
+    "url": "https://kamernet.nl/en/for-rent/room-almere/duke-ellingtonstraat/room-2425466"
+  },
+  "kamernet:2425468": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 850,
+    "title": "Arnodreef, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/arnodreef/room-2425468"
+  },
+  "kamernet:2425475": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 850,
+    "title": "Het Hoogt, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/het-hoogt/room-2425475"
+  },
+  "kamernet:2425478": {
+    "city": "Zaandam",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 800,
+    "title": "Kweekerstraat, Zaandam",
+    "url": "https://kamernet.nl/en/for-rent/room-zaandam/kweekerstraat/room-2425478"
+  },
+  "kamernet:2425482": {
+    "city": "Vleuten",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 550,
+    "title": "Beerschoten, Vleuten",
+    "url": "https://kamernet.nl/en/for-rent/room-vleuten/beerschoten/room-2425482"
+  },
+  "kamernet:2425487": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 600,
+    "title": "Brederoplein, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/brederoplein/room-2425487"
+  },
+  "kamernet:2425498": {
+    "city": "Zaandam",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 995,
+    "title": "Botenmakersstraat, Zaandam",
+    "url": "https://kamernet.nl/en/for-rent/room-zaandam/botenmakersstraat/room-2425498"
+  },
+  "kamernet:2425499": {
+    "city": "Zaandam",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 1000,
+    "title": "Provincialeweg, Zaandam",
+    "url": "https://kamernet.nl/en/for-rent/room-zaandam/provincialeweg/room-2425499"
+  },
+  "kamernet:2425509": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 1100,
+    "title": "Kalverstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/kalverstraat/room-2425509"
+  },
+  "kamernet:2425511": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 950,
+    "title": "Pieter van der Doesstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/pieter-van-der-doesstraat/room-2425511"
+  },
+  "kamernet:2425529": {
+    "city": "Soesterberg",
+    "first_seen": "2026-12-13T23:54:59+00:00",
+    "notified": false,
+    "price": 600,
+    "title": "Simon Stevinlaan, Soesterberg",
+    "url": "https://kamernet.nl/en/for-rent/room-soesterberg/simon-stevinlaan/room-2425529"
   }
 }
