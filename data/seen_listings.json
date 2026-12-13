@@ -21623,6 +21623,14 @@
     "title": "Postjesweg, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/postjesweg/room-2425228"
   },
+  "kamernet:2425235": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-13T08:14:19+00:00",
+    "notified": false,
+    "price": 600,
+    "title": "Ridderlaan, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/ridderlaan/room-2425235"
+  },
   "kamernet:2425247": {
     "city": "Almere",
     "first_seen": "2026-12-12T19:43:02+00:00",
@@ -21710,5 +21718,21 @@
     "price": 800,
     "title": "Lange Jufferstraat, Utrecht",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/lange-jufferstraat/room-2425329"
+  },
+  "kamernet:2425379": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-13T08:14:19+00:00",
+    "notified": false,
+    "price": 1000,
+    "title": "C. van Maasdijkstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/c-van-maasdijkstraat/room-2425379"
+  },
+  "kamernet:2425382": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-13T08:14:19+00:00",
+    "notified": false,
+    "price": 880,
+    "title": "Korfoedreef, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/korfoedreef/room-2425382"
   }
 }
