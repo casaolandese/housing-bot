@@ -19407,6 +19407,14 @@
     "title": "Perseusstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/perseusstraat/room-2422667"
   },
+  "kamernet:2422674": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-14T13:41:59+00:00",
+    "notified": false,
+    "price": 930,
+    "title": "Dijkgraafplein, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/dijkgraafplein/room-2422674"
+  },
   "kamernet:2422675": {
     "city": "Amsterdam",
     "first_seen": "2026-12-02T16:41:19+00:00",
@@ -21727,6 +21735,14 @@
     "title": "Langswater, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/langswater/room-2425358"
   },
+  "kamernet:2425361": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-14T13:41:59+00:00",
+    "notified": false,
+    "price": 980,
+    "title": "Hoekenes, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hoekenes/room-2425361"
+  },
   "kamernet:2425364": {
     "city": "Amsterdam",
     "first_seen": "2026-12-13T23:54:59+00:00",
@@ -21879,6 +21895,14 @@
     "title": "Provincialeweg, Zaandam",
     "url": "https://kamernet.nl/en/for-rent/room-zaandam/provincialeweg/room-2425499"
   },
+  "kamernet:2425502": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-14T13:41:59+00:00",
+    "notified": false,
+    "price": 1414,
+    "title": "Gaaspstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/gaaspstraat/room-2425502"
+  },
   "kamernet:2425509": {
     "city": "Amsterdam",
     "first_seen": "2026-12-13T23:54:59+00:00",
@@ -21895,6 +21919,30 @@
     "title": "Pieter van der Doesstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/pieter-van-der-doesstraat/room-2425511"
   },
+  "kamernet:2425519": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-14T13:41:59+00:00",
+    "notified": false,
+    "price": 1100,
+    "title": "Le Mairekade, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/le-mairekade/room-2425519"
+  },
+  "kamernet:2425523": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-14T13:41:59+00:00",
+    "notified": false,
+    "price": 1250,
+    "title": "Albert Cuypstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/albert-cuypstraat/room-2425523"
+  },
+  "kamernet:2425528": {
+    "city": "Hilversum",
+    "first_seen": "2026-12-14T13:41:59+00:00",
+    "notified": false,
+    "price": 650,
+    "title": "Jan van der Heijdenstraat, Hilversum",
+    "url": "https://kamernet.nl/en/for-rent/room-hilversum/jan-van-der-heijdenstraat/room-2425528"
+  },
   "kamernet:2425529": {
     "city": "Soesterberg",
     "first_seen": "2026-12-13T23:54:59+00:00",
@@ -21902,5 +21950,101 @@
     "price": 600,
     "title": "Simon Stevinlaan, Soesterberg",
     "url": "https://kamernet.nl/en/for-rent/room-soesterberg/simon-stevinlaan/room-2425529"
+  },
+  "kamernet:2425545": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-14T13:41:59+00:00",
+    "notified": false,
+    "price": 575,
+    "title": "Hannolaan, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/hannolaan/room-2425545"
+  },
+  "kamernet:2425554": {
+    "city": "Diemen",
+    "first_seen": "2026-12-14T13:41:59+00:00",
+    "notified": false,
+    "price": 980,
+    "title": "Oranjeplantsoen, Diemen",
+    "url": "https://kamernet.nl/en/for-rent/room-diemen/oranjeplantsoen/room-2425554"
+  },
+  "kamernet:2425564": {
+    "city": "Hilversum",
+    "first_seen": "2026-12-14T13:41:59+00:00",
+    "notified": false,
+    "price": 760,
+    "title": "Kamerlingh Onnesweg, Hilversum",
+    "url": "https://kamernet.nl/en/for-rent/room-hilversum/kamerlingh-onnesweg/room-2425564"
+  },
+  "kamernet:2425575": {
+    "city": "De Meern",
+    "first_seen": "2026-12-14T13:41:59+00:00",
+    "notified": false,
+    "price": 1000,
+    "title": "Laan 1954, De Meern",
+    "url": "https://kamernet.nl/en/for-rent/room-de-meern/laan-1954/room-2425575"
+  },
+  "kamernet:2425579": {
+    "city": "Uithoorn",
+    "first_seen": "2026-12-14T13:41:59+00:00",
+    "notified": false,
+    "price": 990,
+    "title": "Colijnlaan, Uithoorn",
+    "url": "https://kamernet.nl/en/for-rent/room-uithoorn/colijnlaan/room-2425579"
+  },
+  "kamernet:2425582": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-14T13:41:59+00:00",
+    "notified": false,
+    "price": 900,
+    "title": "Jarasingel, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/jarasingel/room-2425582"
+  },
+  "kamernet:2425604": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-14T13:41:59+00:00",
+    "notified": false,
+    "price": 999,
+    "title": "Eef Kamerbeekstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/eef-kamerbeekstraat/room-2425604"
+  },
+  "kamernet:2425607": {
+    "city": "Maarssen",
+    "first_seen": "2026-12-14T13:41:59+00:00",
+    "notified": false,
+    "price": 1080,
+    "title": "Zwanenkamp, Maarssen",
+    "url": "https://kamernet.nl/en/for-rent/room-maarssen/zwanenkamp/room-2425607"
+  },
+  "kamernet:2425609": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-14T13:41:59+00:00",
+    "notified": false,
+    "price": 1350,
+    "title": "Piet Heinkade, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/piet-heinkade/room-2425609"
+  },
+  "kamernet:2425656": {
+    "city": "Almere",
+    "first_seen": "2026-12-14T13:41:59+00:00",
+    "notified": false,
+    "price": 950,
+    "title": "Hilversumpad, Almere",
+    "url": "https://kamernet.nl/en/for-rent/room-almere/hilversumpad/room-2425656"
+  },
+  "kamernet:2425657": {
+    "city": "Almere",
+    "first_seen": "2026-12-14T13:41:59+00:00",
+    "notified": false,
+    "price": 950,
+    "title": "Barneveldpad, Almere",
+    "url": "https://kamernet.nl/en/for-rent/room-almere/barneveldpad/room-2425657"
+  },
+  "kamernet:2425674": {
+    "city": "Bunnik",
+    "first_seen": "2026-12-14T13:41:59+00:00",
+    "notified": false,
+    "price": 600,
+    "title": "Camminghalaan, Bunnik",
+    "url": "https://kamernet.nl/en/for-rent/room-bunnik/camminghalaan/room-2425674"
   }
 }
