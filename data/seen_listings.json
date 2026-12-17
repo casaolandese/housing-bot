@@ -1055,14 +1055,6 @@
     "title": "Te huur leuke studentenkamer met kitchenette in",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/st-janshovenstraat/room-2394711"
   },
-  "kamernet:2394842": {
-    "city": "Soest",
-    "first_seen": "2026-08-19T20:00:28+00:00",
-    "notified": false,
-    "price": 850,
-    "title": "Dorsvlegel, Soest",
-    "url": "https://kamernet.nl/en/for-rent/room-soest/dorsvlegel/room-2394842"
-  },
   "kamernet:2395602": {
     "city": "Utrecht",
     "first_seen": "2026-09-04T07:33:08+00:00",
@@ -1166,14 +1158,6 @@
     "price": 975,
     "title": "Olympiaplein, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/olympiaplein/room-2399394"
-  },
-  "kamernet:2400091": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-19T17:02:00+00:00",
-    "notified": false,
-    "price": 440,
-    "title": "Sunny room with a kitchen.",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hermitagelaan/room-2400091"
   },
   "kamernet:2400361": {
     "city": "Utrecht",
@@ -21679,6 +21663,14 @@
     "title": "Vleutenseweg, Utrecht",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/vleutenseweg/room-2426454"
   },
+  "kamernet:2426474": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-17T20:50:02+00:00",
+    "notified": false,
+    "price": 1414,
+    "title": "Gaaspstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/gaaspstraat/room-2426474"
+  },
   "kamernet:2426475": {
     "city": "Utrecht",
     "first_seen": "2026-12-17T16:36:59+00:00",
@@ -21686,5 +21678,37 @@
     "price": 1250,
     "title": "Oudegracht, Utrecht",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/oudegracht/room-2426475"
+  },
+  "kamernet:2426553": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-17T20:50:02+00:00",
+    "notified": false,
+    "price": 925,
+    "title": "Bart Poesiatstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bart-poesiatstraat/room-2426553"
+  },
+  "kamernet:2426557": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-17T20:50:02+00:00",
+    "notified": false,
+    "price": 1150,
+    "title": "Markelerbergpad, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/markelerbergpad/room-2426557"
+  },
+  "kamernet:2426558": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-17T20:50:02+00:00",
+    "notified": false,
+    "price": 999,
+    "title": "Eef Kamerbeekstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/eef-kamerbeekstraat/room-2426558"
+  },
+  "kamernet:2426572": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-17T20:50:02+00:00",
+    "notified": false,
+    "price": 700,
+    "title": "Marconistraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/marconistraat/room-2426572"
   }
 }
