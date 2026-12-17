@@ -503,14 +503,6 @@
     "title": "Very spacious room",
     "url": "https://kamernet.nl/en/for-rent/room-zaandam/thijssestraat/room-1795399"
   },
-  "kamernet:1945465": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-19T08:04:56+00:00",
-    "notified": false,
-    "price": 1250,
-    "title": "Groenburgwal, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/groenburgwal/room-1945465"
-  },
   "kamernet:1947945": {
     "city": "Amsterdam",
     "first_seen": "2026-10-28T11:39:19+00:00",
@@ -1151,14 +1143,6 @@
     "title": "Ferdinand Bolstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/ferdinand-bolstraat/room-2399077"
   },
-  "kamernet:2399099": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-19T09:54:55+00:00",
-    "notified": true,
-    "price": 900,
-    "title": "Room with a balcony in Osdorp for 2-3 month stay",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/meer-en-vaart/room-2399099"
-  },
   "kamernet:2399302": {
     "city": "Amsterdam",
     "first_seen": "2026-08-26T10:08:47+00:00",
@@ -1222,126 +1206,6 @@
     "price": 1300,
     "title": "Hiraistraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hiraistraat/room-2400637"
-  },
-  "kamernet:2400757": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-19T08:04:56+00:00",
-    "notified": false,
-    "price": 1300,
-    "title": "Pietersbergweg, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/pietersbergweg/room-2400757"
-  },
-  "kamernet:2400763": {
-    "city": "Zaandam",
-    "first_seen": "2026-08-19T08:04:56+00:00",
-    "notified": true,
-    "price": 850,
-    "title": ".",
-    "url": "https://kamernet.nl/en/for-rent/room-zaandam/barbara-van-meertenstraat/room-2400763"
-  },
-  "kamernet:2400772": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-19T08:04:56+00:00",
-    "notified": true,
-    "price": 850,
-    "title": ".",
-    "url": "https://kamernet.nl/en/for-rent/room-utrecht/huizingalaan/room-2400772"
-  },
-  "kamernet:2400792": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-19T08:04:56+00:00",
-    "notified": false,
-    "price": 1220,
-    "title": "Omval, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/omval/room-2400792"
-  },
-  "kamernet:2400809": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-19T08:04:56+00:00",
-    "notified": false,
-    "price": 1500,
-    "title": "Anna Blamansingel, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/anna-blamansingel/room-2400809"
-  },
-  "kamernet:2400819": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-19T08:04:56+00:00",
-    "notified": false,
-    "price": 100,
-    "title": "Ochtenhof, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/ochtenhof/room-2400819"
-  },
-  "kamernet:2400828": {
-    "city": "Zeist",
-    "first_seen": "2026-08-19T08:04:56+00:00",
-    "notified": false,
-    "price": 499,
-    "title": "Onderhuurder gezocht Zeist!",
-    "url": "https://kamernet.nl/en/for-rent/room-zeist/warande/room-2400828"
-  },
-  "kamernet:2400830": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-19T06:04:27+00:00",
-    "notified": true,
-    "price": 866,
-    "title": "Penthouse in the heart of Utrecht",
-    "url": "https://kamernet.nl/en/for-rent/room-utrecht/vleutenseweg/room-2400830"
-  },
-  "kamernet:2400833": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-19T08:04:56+00:00",
-    "notified": false,
-    "price": 950,
-    "title": "Emfuleni, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/emfuleni/room-2400833"
-  },
-  "kamernet:2400838": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-19T08:04:56+00:00",
-    "notified": false,
-    "price": 85,
-    "title": "Wibautstraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/wibautstraat/room-2400838"
-  },
-  "kamernet:2400848": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-19T08:04:56+00:00",
-    "notified": false,
-    "price": 950,
-    "title": "Jan Muschstraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/jan-muschstraat/room-2400848"
-  },
-  "kamernet:2400850": {
-    "city": "Haarlem",
-    "first_seen": "2026-08-19T08:04:56+00:00",
-    "notified": false,
-    "price": 749,
-    "title": "Nette kamer midden in Haarlem centrum",
-    "url": "https://kamernet.nl/en/for-rent/room-haarlem/barrevoetestraat/room-2400850"
-  },
-  "kamernet:2400855": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-19T08:04:56+00:00",
-    "notified": true,
-    "price": 900,
-    "title": "Light  and fully furnished room for rent",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/arent-janszoon-ernststraat/room-2400855"
-  },
-  "kamernet:2400874": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-19T09:54:55+00:00",
-    "notified": false,
-    "price": 1050,
-    "title": "Haarlemmerweg, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/haarlemmerweg/room-2400874"
-  },
-  "kamernet:2400875": {
-    "city": "De Meern",
-    "first_seen": "2026-08-19T09:54:55+00:00",
-    "notified": true,
-    "price": 800,
-    "title": "Room for rent",
-    "url": "https://kamernet.nl/en/for-rent/room-de-meern/keerkring/room-2400875"
   },
   "kamernet:2400898": {
     "city": "Amsterdam",
@@ -21119,6 +20983,14 @@
     "title": "Pieter van der Doesstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/pieter-van-der-doesstraat/room-2425511"
   },
+  "kamernet:2425516": {
+    "city": "Uithoorn",
+    "first_seen": "2026-12-17T10:10:47+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Colijnlaan, Uithoorn",
+    "url": "https://kamernet.nl/en/for-rent/room-uithoorn/colijnlaan/room-2425516"
+  },
   "kamernet:2425519": {
     "city": "Amsterdam",
     "first_seen": "2026-12-14T13:41:59+00:00",
@@ -21511,6 +21383,14 @@
     "title": "Trumanlaan, Utrecht",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/trumanlaan/room-2426007"
   },
+  "kamernet:2426014": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-17T10:10:47+00:00",
+    "notified": false,
+    "price": 685,
+    "title": "Voorstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/voorstraat/room-2426014"
+  },
   "kamernet:2426016": {
     "city": "Amsterdam",
     "first_seen": "2026-12-16T15:56:51+00:00",
@@ -21774,5 +21654,37 @@
     "price": 1000,
     "title": "Steelvlietplein, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/steelvlietplein/room-2426310"
+  },
+  "kamernet:2426326": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-17T10:10:47+00:00",
+    "notified": false,
+    "price": 1044,
+    "title": "Prinses Beatrixplein, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/prinses-beatrixplein/room-2426326"
+  },
+  "kamernet:2426341": {
+    "city": "Heemskerk",
+    "first_seen": "2026-12-17T10:10:47+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Twentestraat, Heemskerk",
+    "url": "https://kamernet.nl/en/for-rent/room-heemskerk/twentestraat/room-2426341"
+  },
+  "kamernet:2426355": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-17T10:10:47+00:00",
+    "notified": false,
+    "price": 799,
+    "title": "Waterlandplein, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/waterlandplein/room-2426355"
+  },
+  "kamernet:2426390": {
+    "city": "Diemen",
+    "first_seen": "2026-12-17T10:10:47+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Rietzangerweg, Diemen",
+    "url": "https://kamernet.nl/en/for-rent/room-diemen/rietzangerweg/room-2426390"
   }
 }
