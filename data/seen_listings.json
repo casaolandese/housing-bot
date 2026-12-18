@@ -1047,14 +1047,6 @@
     "title": "Rijnstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/rijnstraat/room-2394584"
   },
-  "kamernet:2394711": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-20T03:13:56+00:00",
-    "notified": true,
-    "price": 530,
-    "title": "Te huur leuke studentenkamer met kitchenette in",
-    "url": "https://kamernet.nl/en/for-rent/room-utrecht/st-janshovenstraat/room-2394711"
-  },
   "kamernet:2395602": {
     "city": "Utrecht",
     "first_seen": "2026-09-04T07:33:08+00:00",
@@ -1190,62 +1182,6 @@
     "price": 1300,
     "title": "Hiraistraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hiraistraat/room-2400637"
-  },
-  "kamernet:2400951": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-20T08:07:54+00:00",
-    "notified": true,
-    "price": 710,
-    "title": "Room in Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/maria-snelplantsoen/room-2400951"
-  },
-  "kamernet:2400993": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-20T08:07:54+00:00",
-    "notified": false,
-    "price": 850,
-    "title": "There is a room for rent",
-    "url": "https://kamernet.nl/en/for-rent/room-utrecht/arnodreef/room-2400993"
-  },
-  "kamernet:2401037": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-20T08:07:54+00:00",
-    "notified": false,
-    "price": 1200,
-    "title": "Theo Frenkelhof, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/theo-frenkelhof/room-2401037"
-  },
-  "kamernet:2401039": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-20T08:07:54+00:00",
-    "notified": false,
-    "price": 980,
-    "title": "Bart de Ligtstraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bart-de-ligtstraat/room-2401039"
-  },
-  "kamernet:2401043": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-20T08:07:54+00:00",
-    "notified": false,
-    "price": 1200,
-    "title": "Admiraal De Ruijterweg, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/admiraal-de-ruijterweg/room-2401043"
-  },
-  "kamernet:2401044": {
-    "city": "Hoofddorp",
-    "first_seen": "2026-08-20T08:07:54+00:00",
-    "notified": false,
-    "price": 1100,
-    "title": "Kruisweg, Hoofddorp",
-    "url": "https://kamernet.nl/en/for-rent/room-hoofddorp/kruisweg/room-2401044"
-  },
-  "kamernet:2401056": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-20T08:07:54+00:00",
-    "notified": false,
-    "price": 995,
-    "title": "Van Lennepstraat, Utrecht",
-    "url": "https://kamernet.nl/en/for-rent/room-utrecht/van-lennepstraat/room-2401056"
   },
   "kamernet:2401088": {
     "city": "Amsterdam",
@@ -21710,5 +21646,85 @@
     "price": 700,
     "title": "Marconistraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/marconistraat/room-2426572"
+  },
+  "kamernet:2426610": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-18T11:16:32+00:00",
+    "notified": false,
+    "price": 500,
+    "title": "Halmaheirastraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/halmaheirastraat/room-2426610"
+  },
+  "kamernet:2426626": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-18T11:16:32+00:00",
+    "notified": false,
+    "price": 800,
+    "title": "Tidorestraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/tidorestraat/room-2426626"
+  },
+  "kamernet:2426627": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-18T11:16:32+00:00",
+    "notified": false,
+    "price": 1150,
+    "title": "Ertskade, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/ertskade/room-2426627"
+  },
+  "kamernet:2426635": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-18T11:16:32+00:00",
+    "notified": false,
+    "price": 1000,
+    "title": "Bijlmerplein, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bijlmerplein/room-2426635"
+  },
+  "kamernet:2426645": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-18T11:16:32+00:00",
+    "notified": false,
+    "price": 930,
+    "title": "Dijkgraafplein, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/dijkgraafplein/room-2426645"
+  },
+  "kamernet:2426650": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-18T11:16:32+00:00",
+    "notified": false,
+    "price": 1200,
+    "title": "Ben van Meerendonkstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/ben-van-meerendonkstraat/room-2426650"
+  },
+  "kamernet:2426654": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-18T11:16:32+00:00",
+    "notified": false,
+    "price": 1100,
+    "title": "Witte de Withstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/witte-de-withstraat/room-2426654"
+  },
+  "kamernet:2426659": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-18T11:16:32+00:00",
+    "notified": false,
+    "price": 1070,
+    "title": "Groeneweg, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/groeneweg/room-2426659"
+  },
+  "kamernet:2426669": {
+    "city": "Nieuwegein",
+    "first_seen": "2026-12-18T11:16:32+00:00",
+    "notified": false,
+    "price": 950,
+    "title": "Stootvalk, Nieuwegein",
+    "url": "https://kamernet.nl/en/for-rent/room-nieuwegein/stootvalk/room-2426669"
+  },
+  "kamernet:2426670": {
+    "city": "Nieuwegein",
+    "first_seen": "2026-12-18T11:16:32+00:00",
+    "notified": false,
+    "price": 1000,
+    "title": "Stootvalk, Nieuwegein",
+    "url": "https://kamernet.nl/en/for-rent/room-nieuwegein/stootvalk/room-2426670"
   }
 }
