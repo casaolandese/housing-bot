@@ -1191,62 +1191,6 @@
     "title": "Beschikbaar: leuke studentenkamer met kitchenette",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/st-janshovenstraat/room-2401196"
   },
-  "kamernet:2401243": {
-    "city": "Amstelveen",
-    "first_seen": "2026-08-21T07:57:54+00:00",
-    "notified": false,
-    "price": 1220,
-    "title": "Patrijspoort, Amstelveen",
-    "url": "https://kamernet.nl/en/for-rent/room-amstelveen/patrijspoort/room-2401243"
-  },
-  "kamernet:2401254": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-21T07:57:54+00:00",
-    "notified": false,
-    "price": 1100,
-    "title": "Marco Polostraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/marco-polostraat/room-2401254"
-  },
-  "kamernet:2401256": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-21T07:57:54+00:00",
-    "notified": true,
-    "price": 800,
-    "title": "Room for rent in Biljmer!!",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hogevecht/room-2401256"
-  },
-  "kamernet:2401260": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-21T07:57:54+00:00",
-    "notified": true,
-    "price": 650,
-    "title": "2 rooms available on milosdreef",
-    "url": "https://kamernet.nl/en/for-rent/room-utrecht/milosdreef/room-2401260"
-  },
-  "kamernet:2401267": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-21T07:57:54+00:00",
-    "notified": false,
-    "price": 2139,
-    "title": "Van de Sande Bakhuijzenstraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/van-de-sande-bakhuijzenstraat/room-2401267"
-  },
-  "kamernet:2401274": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-21T07:57:54+00:00",
-    "notified": false,
-    "price": 1600,
-    "title": "Frans Halsstraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/frans-halsstraat/room-2401274"
-  },
-  "kamernet:2401287": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-21T09:56:29+00:00",
-    "notified": false,
-    "price": 900,
-    "title": "Cozy room for rent near Bijlmer Arena-GIRLS ONLY.",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/fleerde/room-2401287"
-  },
   "kamernet:2401288": {
     "city": "Amsterdam",
     "first_seen": "2026-08-24T10:24:23+00:00",
@@ -1254,30 +1198,6 @@
     "price": 970,
     "title": "Mattenbiesstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/mattenbiesstraat/room-2401288"
-  },
-  "kamernet:2401327": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-21T07:57:54+00:00",
-    "notified": true,
-    "price": 890,
-    "title": "1 room available in Amsterdam with registration",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/clara-zetkinstraat/room-2401327"
-  },
-  "kamernet:2401357": {
-    "city": "Uithoorn",
-    "first_seen": "2026-08-21T09:56:29+00:00",
-    "notified": false,
-    "price": 750,
-    "title": "Colijnlaan, Uithoorn",
-    "url": "https://kamernet.nl/en/for-rent/room-uithoorn/colijnlaan/room-2401357"
-  },
-  "kamernet:2401361": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-21T09:56:29+00:00",
-    "notified": false,
-    "price": 1100,
-    "title": "Bosrankstraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bosrankstraat/room-2401361"
   },
   "kamernet:2401383": {
     "city": "Halfweg",
@@ -21686,5 +21606,69 @@
     "price": 1100,
     "title": "Mirtestraat, Almere",
     "url": "https://kamernet.nl/en/for-rent/room-almere/mirtestraat/room-2426813"
+  },
+  "kamernet:2426861": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-19T11:02:17+00:00",
+    "notified": false,
+    "price": 900,
+    "title": "Zacharias Jansestraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/zacharias-jansestraat/room-2426861"
+  },
+  "kamernet:2426912": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-19T11:02:17+00:00",
+    "notified": false,
+    "price": 1095,
+    "title": "Oostelijke Handelskade, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/oostelijke-handelskade/room-2426912"
+  },
+  "kamernet:2426922": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-19T11:02:17+00:00",
+    "notified": false,
+    "price": 850,
+    "title": "Bijlmerdreef, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bijlmerdreef/room-2426922"
+  },
+  "kamernet:2426944": {
+    "city": "Haarlem",
+    "first_seen": "2026-12-19T11:02:17+00:00",
+    "notified": false,
+    "price": 950,
+    "title": "Bakenessergracht, Haarlem",
+    "url": "https://kamernet.nl/en/for-rent/room-haarlem/bakenessergracht/room-2426944"
+  },
+  "kamernet:2426951": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-19T11:02:17+00:00",
+    "notified": false,
+    "price": 890,
+    "title": "Bloys van Treslongstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bloys-van-treslongstraat/room-2426951"
+  },
+  "kamernet:2426957": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-19T11:02:17+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Tugelaweg, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/tugelaweg/room-2426957"
+  },
+  "kamernet:2426958": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-19T11:02:17+00:00",
+    "notified": false,
+    "price": 1050,
+    "title": "Pijnackerstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/pijnackerstraat/room-2426958"
+  },
+  "kamernet:2426960": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-19T11:02:17+00:00",
+    "notified": false,
+    "price": 850,
+    "title": "Sweder van Zuylenweg, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/sweder-van-zuylenweg/room-2426960"
   }
 }
