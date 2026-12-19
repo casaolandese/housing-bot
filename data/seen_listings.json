@@ -1159,14 +1159,6 @@
     "title": "Hiraistraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hiraistraat/room-2400637"
   },
-  "kamernet:2401088": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-21T14:09:36+00:00",
-    "notified": false,
-    "price": 862,
-    "title": "Maand september onderhuurster gezocht!",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/kuipersstraat/room-2401088"
-  },
   "kamernet:2401140": {
     "city": "Velsen-Noord",
     "first_seen": "2026-08-23T19:02:32+00:00",
@@ -1206,54 +1198,6 @@
     "price": 1000,
     "title": "Zijkanaal F Oost, Halfweg",
     "url": "https://kamernet.nl/en/for-rent/room-halfweg/zijkanaal-f-oost/room-2401383"
-  },
-  "kamernet:2401385": {
-    "city": "Halfweg",
-    "first_seen": "2026-08-21T11:02:51+00:00",
-    "notified": false,
-    "price": 1000,
-    "title": "Zijkanaal F Oost, Halfweg",
-    "url": "https://kamernet.nl/en/for-rent/room-halfweg/zijkanaal-f-oost/room-2401385"
-  },
-  "kamernet:2401386": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-21T11:02:51+00:00",
-    "notified": false,
-    "price": 800,
-    "title": "Room 13m2  Amsterdam Southeast - 800EURO p.m.",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/3e-kekerstraat/room-2401386"
-  },
-  "kamernet:2401390": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-21T11:02:51+00:00",
-    "notified": false,
-    "price": 1700,
-    "title": "Spuistraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/spuistraat/room-2401390"
-  },
-  "kamernet:2401399": {
-    "city": "Almere",
-    "first_seen": "2026-08-21T12:03:01+00:00",
-    "notified": false,
-    "price": 1400,
-    "title": "Klaverweg, Almere",
-    "url": "https://kamernet.nl/en/for-rent/room-almere/klaverweg/room-2401399"
-  },
-  "kamernet:2401408": {
-    "city": "Hilversum",
-    "first_seen": "2026-08-21T12:03:01+00:00",
-    "notified": false,
-    "price": 695,
-    "title": "Kamerlingh Onnesweg, Hilversum",
-    "url": "https://kamernet.nl/en/for-rent/room-hilversum/kamerlingh-onnesweg/room-2401408"
-  },
-  "kamernet:2401435": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-21T14:09:36+00:00",
-    "notified": false,
-    "price": 750,
-    "title": "room",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/soestdijkstraat/room-2401435"
   },
   "kamernet:2401449": {
     "city": "Amsterdam",
@@ -21623,6 +21567,14 @@
     "title": "Oostelijke Handelskade, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/oostelijke-handelskade/room-2426912"
   },
+  "kamernet:2426914": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-19T15:53:36+00:00",
+    "notified": false,
+    "price": 800,
+    "title": "Oudezijds Voorburgwal, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/oudezijds-voorburgwal/room-2426914"
+  },
   "kamernet:2426922": {
     "city": "Amsterdam",
     "first_seen": "2026-12-19T11:02:17+00:00",
@@ -21670,5 +21622,93 @@
     "price": 850,
     "title": "Sweder van Zuylenweg, Utrecht",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/sweder-van-zuylenweg/room-2426960"
+  },
+  "kamernet:2426965": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-19T15:53:36+00:00",
+    "notified": false,
+    "price": 655,
+    "title": "Monnetlaan, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/monnetlaan/room-2426965"
+  },
+  "kamernet:2426977": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-19T15:53:36+00:00",
+    "notified": false,
+    "price": 1150,
+    "title": "Baron G.A. Tindalplein, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/baron-ga-tindalplein/room-2426977"
+  },
+  "kamernet:2426984": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-19T15:53:36+00:00",
+    "notified": false,
+    "price": 1200,
+    "title": "Rijnlaan, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/rijnlaan/room-2426984"
+  },
+  "kamernet:2426985": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-19T15:53:36+00:00",
+    "notified": false,
+    "price": 1325,
+    "title": "Rijnlaan, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/rijnlaan/room-2426985"
+  },
+  "kamernet:2426992": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-19T15:53:36+00:00",
+    "notified": false,
+    "price": 900,
+    "title": "Oudezijds Voorburgwal, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/oudezijds-voorburgwal/room-2426992"
+  },
+  "kamernet:2427003": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-19T15:53:36+00:00",
+    "notified": false,
+    "price": 795,
+    "title": "Salawatihof, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/salawatihof/room-2427003"
+  },
+  "kamernet:2427005": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-19T15:53:36+00:00",
+    "notified": false,
+    "price": 685,
+    "title": "Voorstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/voorstraat/room-2427005"
+  },
+  "kamernet:2427013": {
+    "city": "Zeist",
+    "first_seen": "2026-12-19T15:53:36+00:00",
+    "notified": false,
+    "price": 895,
+    "title": "Slotlaan, Zeist",
+    "url": "https://kamernet.nl/en/for-rent/room-zeist/slotlaan/room-2427013"
+  },
+  "kamernet:2427018": {
+    "city": "Hilversum",
+    "first_seen": "2026-12-19T15:53:36+00:00",
+    "notified": false,
+    "price": 730,
+    "title": "Langestraat, Hilversum",
+    "url": "https://kamernet.nl/en/for-rent/room-hilversum/langestraat/room-2427018"
+  },
+  "kamernet:2427019": {
+    "city": "Soest",
+    "first_seen": "2026-12-19T15:53:36+00:00",
+    "notified": false,
+    "price": 680,
+    "title": "Soesterbergsestraat, Soest",
+    "url": "https://kamernet.nl/en/for-rent/room-soest/soesterbergsestraat/room-2427019"
+  },
+  "kamernet:2427031": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-19T15:53:36+00:00",
+    "notified": false,
+    "price": 999,
+    "title": "Eef Kamerbeekstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/eef-kamerbeekstraat/room-2427031"
   }
 }
