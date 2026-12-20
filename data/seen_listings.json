@@ -1031,14 +1031,6 @@
     "title": "Room for Rent in Utrecht – Right Next to Rokade",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/prinses-margrietstraat/room-2395602"
   },
-  "kamernet:2396178": {
-    "city": "Uithoorn",
-    "first_seen": "2026-08-22T19:52:37+00:00",
-    "notified": false,
-    "price": 1000,
-    "title": "Colijnlaan, Uithoorn",
-    "url": "https://kamernet.nl/en/for-rent/room-uithoorn/colijnlaan/room-2396178"
-  },
   "kamernet:2396401": {
     "city": "Amsterdam",
     "first_seen": "2026-10-17T17:19:36+00:00",
@@ -21654,5 +21646,13 @@
     "price": 1375,
     "title": "Weesperplein, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/weesperplein/room-2427202"
+  },
+  "kamernet:2427220": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-20T21:23:38+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Juliana van Stolbergstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/juliana-van-stolbergstraat/room-2427220"
   }
 }
