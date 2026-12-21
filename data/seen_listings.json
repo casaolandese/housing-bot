@@ -1,12 +1,4 @@
 {
-  "directwonen:277668": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-23T15:51:54+00:00",
-    "notified": false,
-    "price": 1650,
-    "title": "Lange Nieuwstraat, Utrecht",
-    "url": "https://directwonen.nl/huurwoningen-huren/utrecht/lange-nieuwstraat/studio-277668"
-  },
   "directwonen:502537": {
     "city": "Amsterdam",
     "first_seen": "2026-11-23T14:27:47+00:00",
@@ -1174,126 +1166,6 @@
     "price": 1300,
     "title": "Hugo de Vrieslaan, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hugo-de-vrieslaan/room-2401644"
-  },
-  "kamernet:2401645": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-23T09:59:06+00:00",
-    "notified": true,
-    "price": 650,
-    "title": "Room for rent in Holendrecht",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/nieuwersluishof/room-2401645"
-  },
-  "kamernet:2401667": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-23T09:59:06+00:00",
-    "notified": false,
-    "price": 1100,
-    "title": "Hoofdweg, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hoofdweg/room-2401667"
-  },
-  "kamernet:2401677": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-23T09:59:06+00:00",
-    "notified": false,
-    "price": 795,
-    "title": "Per direct: kamer in Amsterdam Zuid",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/europaboulevard/room-2401677"
-  },
-  "kamernet:2401710": {
-    "city": "Zaandam",
-    "first_seen": "2026-08-23T10:56:13+00:00",
-    "notified": false,
-    "price": 675,
-    "title": "A room for rent, Zaandam centre, 675/pm.",
-    "url": "https://kamernet.nl/en/for-rent/room-zaandam/vurehout/room-2401710"
-  },
-  "kamernet:2401714": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-23T10:56:13+00:00",
-    "notified": false,
-    "price": 1200,
-    "title": "Fregelaan, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/fregelaan/room-2401714"
-  },
-  "kamernet:2401719": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-23T10:56:13+00:00",
-    "notified": false,
-    "price": 975,
-    "title": "Bart Poesiatstraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bart-poesiatstraat/room-2401719"
-  },
-  "kamernet:2401734": {
-    "city": "Diemen",
-    "first_seen": "2026-08-23T10:56:13+00:00",
-    "notified": true,
-    "price": 750,
-    "title": "Oo zoek naar een huisgenoot.",
-    "url": "https://kamernet.nl/en/for-rent/room-diemen/tarwekamp/room-2401734"
-  },
-  "kamernet:2401750": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-23T15:51:54+00:00",
-    "notified": false,
-    "price": 1100,
-    "title": "Hoofdweg, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hoofdweg/room-2401750"
-  },
-  "kamernet:2401751": {
-    "city": "Haarlem",
-    "first_seen": "2026-08-23T13:46:36+00:00",
-    "notified": false,
-    "price": 500,
-    "title": "Room for rent in Haarlem",
-    "url": "https://kamernet.nl/en/for-rent/room-haarlem/ir-lelyweg/room-2401751"
-  },
-  "kamernet:2401752": {
-    "city": "Haarlem",
-    "first_seen": "2026-08-23T13:46:36+00:00",
-    "notified": false,
-    "price": 600,
-    "title": "Room for rent in Haarlem",
-    "url": "https://kamernet.nl/en/for-rent/room-haarlem/ir-lelyweg/room-2401752"
-  },
-  "kamernet:2401753": {
-    "city": "Haarlem",
-    "first_seen": "2026-08-23T13:46:36+00:00",
-    "notified": false,
-    "price": 550,
-    "title": "Room for rent in Haarlem Lelyweg",
-    "url": "https://kamernet.nl/en/for-rent/room-haarlem/ir-lelyweg/room-2401753"
-  },
-  "kamernet:2401755": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-23T15:51:54+00:00",
-    "notified": true,
-    "price": 650,
-    "title": "Nice room in Amsterdam Baarsjes",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/reinier-claeszenstraat/room-2401755"
-  },
-  "kamernet:2401772": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-23T15:51:54+00:00",
-    "notified": false,
-    "price": 1000,
-    "title": "Steelvlietplein, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/steelvlietplein/room-2401772"
-  },
-  "kamernet:2401777": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-23T15:51:54+00:00",
-    "notified": false,
-    "price": 1700,
-    "title": "Cooperatiehof, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/cooperatiehof/room-2401777"
-  },
-  "kamernet:2401778": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-23T15:51:54+00:00",
-    "notified": false,
-    "price": 800,
-    "title": "Room in Amsterdam Reigersbos",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/toutenburgstraat/room-2401778"
   },
   "kamernet:2401800": {
     "city": "Haarlem",
@@ -21631,6 +21503,22 @@
     "title": "Eisenhowerlaan, Utrecht",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/eisenhowerlaan/room-2427161"
   },
+  "kamernet:2427178": {
+    "city": "Diemen",
+    "first_seen": "2026-12-21T16:01:14+00:00",
+    "notified": false,
+    "price": 900,
+    "title": "Knoopkruid, Diemen",
+    "url": "https://kamernet.nl/en/for-rent/room-diemen/knoopkruid/room-2427178"
+  },
+  "kamernet:2427191": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-21T16:01:14+00:00",
+    "notified": false,
+    "price": 1050,
+    "title": "Tugelaweg, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/tugelaweg/room-2427191"
+  },
   "kamernet:2427192": {
     "city": "Hilversum",
     "first_seen": "2026-12-20T17:51:26+00:00",
@@ -21655,6 +21543,14 @@
     "title": "Juliana van Stolbergstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/juliana-van-stolbergstraat/room-2427220"
   },
+  "kamernet:2427228": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-21T16:01:14+00:00",
+    "notified": false,
+    "price": 550,
+    "title": "Pionstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/pionstraat/room-2427228"
+  },
   "kamernet:2427229": {
     "city": "Utrecht",
     "first_seen": "2026-12-21T06:23:57+00:00",
@@ -21662,5 +21558,117 @@
     "price": 900,
     "title": "Sweder van Zuylenweg, Utrecht",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/sweder-van-zuylenweg/room-2427229"
+  },
+  "kamernet:2427242": {
+    "city": "Nieuw-Vennep",
+    "first_seen": "2026-12-21T16:01:14+00:00",
+    "notified": false,
+    "price": 400,
+    "title": "Kinlozen, Nieuw-Vennep",
+    "url": "https://kamernet.nl/en/for-rent/room-nieuw-vennep/kinlozen/room-2427242"
+  },
+  "kamernet:2427256": {
+    "city": "Zaandam",
+    "first_seen": "2026-12-21T16:01:14+00:00",
+    "notified": false,
+    "price": 1450,
+    "title": "De Houthaalder, Zaandam",
+    "url": "https://kamernet.nl/en/for-rent/room-zaandam/de-houthaalder/room-2427256"
+  },
+  "kamernet:2427258": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-21T16:01:14+00:00",
+    "notified": false,
+    "price": 993,
+    "title": "Burgemeester Norbruislaan, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/burgemeester-norbruislaan/room-2427258"
+  },
+  "kamernet:2427261": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-21T16:01:14+00:00",
+    "notified": false,
+    "price": 1250,
+    "title": "Teldershof, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/teldershof/room-2427261"
+  },
+  "kamernet:2427262": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-21T16:01:14+00:00",
+    "notified": false,
+    "price": 1050,
+    "title": "Admiraal De Ruijterweg, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/admiraal-de-ruijterweg/room-2427262"
+  },
+  "kamernet:2427265": {
+    "city": "Hoofddorp",
+    "first_seen": "2026-12-21T16:01:14+00:00",
+    "notified": false,
+    "price": 1000,
+    "title": "Muiderbos, Hoofddorp",
+    "url": "https://kamernet.nl/en/for-rent/room-hoofddorp/muiderbos/room-2427265"
+  },
+  "kamernet:2427308": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-21T16:01:14+00:00",
+    "notified": false,
+    "price": 1400,
+    "title": "Singel, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/singel/room-2427308"
+  },
+  "kamernet:2427321": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-21T16:01:14+00:00",
+    "notified": false,
+    "price": 1223,
+    "title": "Oeverpad, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/oeverpad/room-2427321"
+  },
+  "kamernet:2427326": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-21T16:01:14+00:00",
+    "notified": false,
+    "price": 1200,
+    "title": "Haringbuisdijk, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/haringbuisdijk/room-2427326"
+  },
+  "kamernet:2427329": {
+    "city": "Almere",
+    "first_seen": "2026-12-21T16:01:14+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Duke Ellingtonstraat, Almere",
+    "url": "https://kamernet.nl/en/for-rent/room-almere/duke-ellingtonstraat/room-2427329"
+  },
+  "kamernet:2427347": {
+    "city": "Bussum",
+    "first_seen": "2026-12-21T16:01:14+00:00",
+    "notified": false,
+    "price": 650,
+    "title": "Rostocklaan, Bussum",
+    "url": "https://kamernet.nl/en/for-rent/room-bussum/rostocklaan/room-2427347"
+  },
+  "kamernet:2427351": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-21T16:01:14+00:00",
+    "notified": false,
+    "price": 1350,
+    "title": "Zeilstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/zeilstraat/room-2427351"
+  },
+  "kamernet:2427355": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-21T16:01:14+00:00",
+    "notified": false,
+    "price": 650,
+    "title": "Zakkendragerssteeg, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/zakkendragerssteeg/room-2427355"
+  },
+  "kamernet:2427381": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-21T16:01:14+00:00",
+    "notified": false,
+    "price": 650,
+    "title": "Westerstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/westerstraat/room-2427381"
   }
 }
