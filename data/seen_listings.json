@@ -463,6 +463,14 @@
     "title": "Loeff Berchmakerstraat, Utrecht",
     "url": "https://directwonen.nl/huurwoningen-huren/utrecht/loeff-berchmakerstraat/kamer-525513"
   },
+  "directwonen:525648": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-21T23:01:08+00:00",
+    "notified": false,
+    "price": 1395,
+    "title": "Potterstraat, Utrecht",
+    "url": "https://directwonen.nl/huurwoningen-huren/utrecht/potterstraat/studio-525648"
+  },
   "kamernet:1698558": {
     "city": "Hilversum",
     "first_seen": "2026-08-24T14:26:50+00:00",
@@ -1127,14 +1135,6 @@
     "title": "Hiraistraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hiraistraat/room-2400637"
   },
-  "kamernet:2401140": {
-    "city": "Velsen-Noord",
-    "first_seen": "2026-08-23T19:02:32+00:00",
-    "notified": false,
-    "price": 470,
-    "title": "Schulpweg, Velsen-Noord",
-    "url": "https://kamernet.nl/en/for-rent/room-velsen-noord/schulpweg/room-2401140"
-  },
   "kamernet:2401196": {
     "city": "Utrecht",
     "first_seen": "2026-09-09T08:59:28+00:00",
@@ -1167,30 +1167,6 @@
     "title": "Hugo de Vrieslaan, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hugo-de-vrieslaan/room-2401644"
   },
-  "kamernet:2401800": {
-    "city": "Haarlem",
-    "first_seen": "2026-08-23T16:57:41+00:00",
-    "notified": false,
-    "price": 560,
-    "title": "kamer huur",
-    "url": "https://kamernet.nl/en/for-rent/room-haarlem/prinsessekade/room-2401800"
-  },
-  "kamernet:2401801": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-23T17:50:33+00:00",
-    "notified": false,
-    "price": 739,
-    "title": "Kamer te Huur | €750,- incl. | Midden in Centrum",
-    "url": "https://kamernet.nl/en/for-rent/room-utrecht/mariastraat/room-2401801"
-  },
-  "kamernet:2401807": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-23T17:50:33+00:00",
-    "notified": false,
-    "price": 1400,
-    "title": "Koningin Wilhelminaplein, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/koningin-wilhelminaplein/room-2401807"
-  },
   "kamernet:2401811": {
     "city": "Rijsenhout",
     "first_seen": "2026-08-24T08:30:14+00:00",
@@ -1198,14 +1174,6 @@
     "price": 900,
     "title": "Bennebroekerweg, Rijsenhout",
     "url": "https://kamernet.nl/en/for-rent/room-rijsenhout/bennebroekerweg/room-2401811"
-  },
-  "kamernet:2401835": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-23T22:50:01+00:00",
-    "notified": false,
-    "price": 1100,
-    "title": "Livingstonelaan, Utrecht",
-    "url": "https://kamernet.nl/en/for-rent/room-utrecht/livingstonelaan/room-2401835"
   },
   "kamernet:2401842": {
     "city": "Amsterdam",
@@ -21670,5 +21638,21 @@
     "price": 650,
     "title": "Westerstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/westerstraat/room-2427381"
+  },
+  "kamernet:2427437": {
+    "city": "Vleuten",
+    "first_seen": "2026-12-21T23:01:08+00:00",
+    "notified": false,
+    "price": 565,
+    "title": "Haarzichtlaan, Vleuten",
+    "url": "https://kamernet.nl/en/for-rent/room-vleuten/haarzichtlaan/room-2427437"
+  },
+  "kamernet:2427441": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-21T23:01:08+00:00",
+    "notified": false,
+    "price": 975,
+    "title": "Gouden Leeuw, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/gouden-leeuw/room-2427441"
   }
 }
