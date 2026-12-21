@@ -21654,5 +21654,13 @@
     "price": 750,
     "title": "Juliana van Stolbergstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/juliana-van-stolbergstraat/room-2427220"
+  },
+  "kamernet:2427229": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-21T06:23:57+00:00",
+    "notified": false,
+    "price": 900,
+    "title": "Sweder van Zuylenweg, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/sweder-van-zuylenweg/room-2427229"
   }
 }
