@@ -591,14 +591,6 @@
     "title": "Lorentzweg, Hilversum",
     "url": "https://kamernet.nl/en/for-rent/room-hilversum/lorentzweg/room-2214650"
   },
-  "kamernet:2214892": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-24T10:24:23+00:00",
-    "notified": true,
-    "price": 799,
-    "title": "gedeelde kamer",
-    "url": "https://kamernet.nl/en/for-rent/room-utrecht/lucasbolwerk/room-2214892"
-  },
   "kamernet:2239287": {
     "city": "Bilthoven",
     "first_seen": "2026-09-30T15:24:20+00:00",
@@ -1143,14 +1135,6 @@
     "title": "Beschikbaar: leuke studentenkamer met kitchenette",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/st-janshovenstraat/room-2401196"
   },
-  "kamernet:2401288": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-24T10:24:23+00:00",
-    "notified": false,
-    "price": 970,
-    "title": "Mattenbiesstraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/mattenbiesstraat/room-2401288"
-  },
   "kamernet:2401383": {
     "city": "Halfweg",
     "first_seen": "2026-09-17T07:06:39+00:00",
@@ -1166,30 +1150,6 @@
     "price": 1300,
     "title": "Hugo de Vrieslaan, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hugo-de-vrieslaan/room-2401644"
-  },
-  "kamernet:2401811": {
-    "city": "Rijsenhout",
-    "first_seen": "2026-08-24T08:30:14+00:00",
-    "notified": false,
-    "price": 900,
-    "title": "Bennebroekerweg, Rijsenhout",
-    "url": "https://kamernet.nl/en/for-rent/room-rijsenhout/bennebroekerweg/room-2401811"
-  },
-  "kamernet:2401842": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-24T08:30:14+00:00",
-    "notified": false,
-    "price": 1200,
-    "title": "Balearenlaan, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/balearenlaan/room-2401842"
-  },
-  "kamernet:2401844": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-24T08:30:14+00:00",
-    "notified": false,
-    "price": 1185,
-    "title": "Eerste Constantijn Huygensstraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/eerste-constantijn-huygensstraat/room-2401844"
   },
   "kamernet:2401885": {
     "city": "Amsterdam",
@@ -19903,6 +19863,14 @@
     "title": "Ridderlaan, Utrecht",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/ridderlaan/room-2425235"
   },
+  "kamernet:2425238": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-22T11:17:27+00:00",
+    "notified": false,
+    "price": 390,
+    "title": "Stroyenborchdreef, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/stroyenborchdreef/room-2425238"
+  },
   "kamernet:2425247": {
     "city": "Almere",
     "first_seen": "2026-12-12T19:43:02+00:00",
@@ -20358,6 +20326,14 @@
     "price": 800,
     "title": "Texelstraat, Zaandam",
     "url": "https://kamernet.nl/en/for-rent/room-zaandam/texelstraat/room-2425681"
+  },
+  "kamernet:2425685": {
+    "city": "Hilversum",
+    "first_seen": "2026-12-22T11:17:27+00:00",
+    "notified": false,
+    "price": 310,
+    "title": "Havenstraat, Hilversum",
+    "url": "https://kamernet.nl/en/for-rent/room-hilversum/havenstraat/room-2425685"
   },
   "kamernet:2425686": {
     "city": "Amsterdam",
@@ -21479,6 +21455,14 @@
     "title": "Knoopkruid, Diemen",
     "url": "https://kamernet.nl/en/for-rent/room-diemen/knoopkruid/room-2427178"
   },
+  "kamernet:2427186": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-22T11:17:27+00:00",
+    "notified": false,
+    "price": 1500,
+    "title": "Cooperatiehof, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/cooperatiehof/room-2427186"
+  },
   "kamernet:2427191": {
     "city": "Amsterdam",
     "first_seen": "2026-12-21T16:01:14+00:00",
@@ -21639,6 +21623,38 @@
     "title": "Westerstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/westerstraat/room-2427381"
   },
+  "kamernet:2427409": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-22T11:17:27+00:00",
+    "notified": false,
+    "price": 1200,
+    "title": "Rijnlaan, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/rijnlaan/room-2427409"
+  },
+  "kamernet:2427422": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-22T11:17:27+00:00",
+    "notified": false,
+    "price": 1350,
+    "title": "Kanaalstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/kanaalstraat/room-2427422"
+  },
+  "kamernet:2427424": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-22T11:17:27+00:00",
+    "notified": false,
+    "price": 1150,
+    "title": "Piet Gijzenbrugstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/piet-gijzenbrugstraat/room-2427424"
+  },
+  "kamernet:2427426": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-22T11:17:27+00:00",
+    "notified": false,
+    "price": 915,
+    "title": "Eerste Constantijn Huygensstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/eerste-constantijn-huygensstraat/room-2427426"
+  },
   "kamernet:2427437": {
     "city": "Vleuten",
     "first_seen": "2026-12-21T23:01:08+00:00",
@@ -21654,5 +21670,93 @@
     "price": 975,
     "title": "Gouden Leeuw, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/gouden-leeuw/room-2427441"
+  },
+  "kamernet:2427470": {
+    "city": "Zaandam",
+    "first_seen": "2026-12-22T11:17:27+00:00",
+    "notified": false,
+    "price": 875,
+    "title": "Opera, Zaandam",
+    "url": "https://kamernet.nl/en/for-rent/room-zaandam/opera/room-2427470"
+  },
+  "kamernet:2427472": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-22T11:17:27+00:00",
+    "notified": false,
+    "price": 700,
+    "title": "Jan Pieterszoon Coenstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/jan-pieterszoon-coenstraat/room-2427472"
+  },
+  "kamernet:2427475": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-22T11:17:27+00:00",
+    "notified": false,
+    "price": 650,
+    "title": "Jan Pieterszoon Coenstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/jan-pieterszoon-coenstraat/room-2427475"
+  },
+  "kamernet:2427483": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-22T11:17:27+00:00",
+    "notified": false,
+    "price": 1650,
+    "title": "Warmoesstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/warmoesstraat/room-2427483"
+  },
+  "kamernet:2427485": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-22T11:17:27+00:00",
+    "notified": false,
+    "price": 1000,
+    "title": "Bijlmerplein, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bijlmerplein/room-2427485"
+  },
+  "kamernet:2427502": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-22T11:17:27+00:00",
+    "notified": false,
+    "price": 900,
+    "title": "Pantograafstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/pantograafstraat/room-2427502"
+  },
+  "kamernet:2427503": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-22T11:17:27+00:00",
+    "notified": false,
+    "price": 1100,
+    "title": "President Allendelaan, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/president-allendelaan/room-2427503"
+  },
+  "kamernet:2427531": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-22T11:17:27+00:00",
+    "notified": false,
+    "price": 1255,
+    "title": "Herengracht, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/herengracht/room-2427531"
+  },
+  "kamernet:2427552": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-22T11:17:27+00:00",
+    "notified": false,
+    "price": 900,
+    "title": "Maassluisstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/maassluisstraat/room-2427552"
+  },
+  "kamernet:2427559": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-22T11:17:27+00:00",
+    "notified": false,
+    "price": 999,
+    "title": "Eef Kamerbeekstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/eef-kamerbeekstraat/room-2427559"
+  },
+  "kamernet:2427562": {
+    "city": "Hilversum",
+    "first_seen": "2026-12-22T11:17:27+00:00",
+    "notified": false,
+    "price": 625,
+    "title": "Langestraat, Hilversum",
+    "url": "https://kamernet.nl/en/for-rent/room-hilversum/langestraat/room-2427562"
   }
 }
