@@ -863,14 +863,6 @@
     "title": "Fritz Conijnstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/fritz-conijnstraat/room-2367212"
   },
-  "kamernet:2370283": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-25T16:18:35+00:00",
-    "notified": false,
-    "price": 1150,
-    "title": "Scheldestraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/scheldestraat/room-2370283"
-  },
   "kamernet:2373062": {
     "city": "Amsterdam",
     "first_seen": "2026-09-28T16:06:10+00:00",
@@ -1039,14 +1031,6 @@
     "title": "Elisabeth Boddaertstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/elisabeth-boddaertstraat/room-2396846"
   },
-  "kamernet:2397022": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-25T16:18:35+00:00",
-    "notified": false,
-    "price": 975,
-    "title": "Aquamarijnlaan, Utrecht",
-    "url": "https://kamernet.nl/en/for-rent/room-utrecht/aquamarijnlaan/room-2397022"
-  },
   "kamernet:2397054": {
     "city": "Amsterdam",
     "first_seen": "2026-10-30T11:33:58+00:00",
@@ -1183,14 +1167,6 @@
     "title": "Spacious room in large appartment",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/h-cleyndertweg/room-2402105"
   },
-  "kamernet:2402115": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-25T11:02:28+00:00",
-    "notified": true,
-    "price": 700,
-    "title": "Cozy room in Amsterdam West",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/lederambachtstraat/room-2402115"
-  },
   "kamernet:2402135": {
     "city": "Utrecht",
     "first_seen": "2026-08-26T11:51:23+00:00",
@@ -1198,38 +1174,6 @@
     "price": 1050,
     "title": "Van der Mondestraat, Utrecht",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/van-der-mondestraat/room-2402135"
-  },
-  "kamernet:2402173": {
-    "city": "Hilversum",
-    "first_seen": "2026-08-25T14:08:05+00:00",
-    "notified": false,
-    "price": 640,
-    "title": "Lorentzweg, Hilversum",
-    "url": "https://kamernet.nl/en/for-rent/room-hilversum/lorentzweg/room-2402173"
-  },
-  "kamernet:2402195": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-25T14:08:05+00:00",
-    "notified": false,
-    "price": 1200,
-    "title": "Commelinstraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/commelinstraat/room-2402195"
-  },
-  "kamernet:2402196": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-25T14:08:05+00:00",
-    "notified": false,
-    "price": 950,
-    "title": "Balboastraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/balboastraat/room-2402196"
-  },
-  "kamernet:2402205": {
-    "city": "Zeist",
-    "first_seen": "2026-08-25T14:08:05+00:00",
-    "notified": false,
-    "price": 895,
-    "title": "Female only student private room",
-    "url": "https://kamernet.nl/en/for-rent/room-zeist/steynlaan/room-2402205"
   },
   "kamernet:2402209": {
     "city": "Utrecht",
@@ -21183,6 +21127,14 @@
     "title": "Laan 1954, De Meern",
     "url": "https://kamernet.nl/en/for-rent/room-de-meern/laan-1954/room-2427116"
   },
+  "kamernet:2427120": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-23T17:31:37+00:00",
+    "notified": false,
+    "price": 950,
+    "title": "Reimersbeek, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/reimersbeek/room-2427120"
+  },
   "kamernet:2427140": {
     "city": "Amsterdam",
     "first_seen": "2026-12-20T17:51:26+00:00",
@@ -21430,6 +21382,14 @@
     "price": 650,
     "title": "Zakkendragerssteeg, Utrecht",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/zakkendragerssteeg/room-2427355"
+  },
+  "kamernet:2427359": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-23T17:31:37+00:00",
+    "notified": false,
+    "price": 950,
+    "title": "Oostakkerstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/oostakkerstraat/room-2427359"
   },
   "kamernet:2427381": {
     "city": "Amsterdam",
@@ -21710,5 +21670,61 @@
     "price": 1150,
     "title": "Bijlmerdreef, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bijlmerdreef/room-2427812"
+  },
+  "kamernet:2427827": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-23T17:31:37+00:00",
+    "notified": false,
+    "price": 900,
+    "title": "Haringbuisdijk, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/haringbuisdijk/room-2427827"
+  },
+  "kamernet:2427842": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-23T17:31:37+00:00",
+    "notified": false,
+    "price": 800,
+    "title": "Lange Jufferstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/lange-jufferstraat/room-2427842"
+  },
+  "kamernet:2427846": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-23T17:31:37+00:00",
+    "notified": false,
+    "price": 795,
+    "title": "Lange Jufferstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/lange-jufferstraat/room-2427846"
+  },
+  "kamernet:2427847": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-23T17:31:37+00:00",
+    "notified": false,
+    "price": 875,
+    "title": "Lange Jufferstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/lange-jufferstraat/room-2427847"
+  },
+  "kamernet:2427854": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-23T17:31:37+00:00",
+    "notified": false,
+    "price": 1550,
+    "title": "Stromarkt, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/stromarkt/room-2427854"
+  },
+  "kamernet:2427879": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-23T17:31:37+00:00",
+    "notified": false,
+    "price": 475,
+    "title": "Hannolaan, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/hannolaan/room-2427879"
+  },
+  "kamernet:2427888": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-23T17:31:37+00:00",
+    "notified": false,
+    "price": 975,
+    "title": "Wedderborg, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/wedderborg/room-2427888"
   }
 }
