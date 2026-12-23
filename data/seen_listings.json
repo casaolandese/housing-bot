@@ -551,6 +551,14 @@
     "title": "Vlietlaan, Bussum",
     "url": "https://kamernet.nl/en/for-rent/room-bussum/vlietlaan/room-2116611"
   },
+  "kamernet:2160035": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-23T22:12:19+00:00",
+    "notified": false,
+    "price": 775,
+    "title": "Johan Huizingalaan, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/johan-huizingalaan/room-2160035"
+  },
   "kamernet:2176834": {
     "city": "Amsterdam",
     "first_seen": "2026-09-14T07:37:14+00:00",
@@ -1182,14 +1190,6 @@
     "price": 480,
     "title": "Studentenkamer te huur aan de Johannes",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/johannes-uitenbogaertstraat/room-2402209"
-  },
-  "kamernet:2402251": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-25T17:51:49+00:00",
-    "notified": false,
-    "price": 1400,
-    "title": "Koningin Wilhelminaplein, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/koningin-wilhelminaplein/room-2402251"
   },
   "kamernet:2402276": {
     "city": "Amsterdam",
@@ -21726,5 +21726,21 @@
     "price": 975,
     "title": "Wedderborg, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/wedderborg/room-2427888"
+  },
+  "kamernet:2427920": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-23T22:12:19+00:00",
+    "notified": false,
+    "price": 695,
+    "title": "Johannes van Andelstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/johannes-van-andelstraat/room-2427920"
+  },
+  "kamernet:2427927": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-23T22:12:19+00:00",
+    "notified": false,
+    "price": 575,
+    "title": "M.P. Lindostraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/mp-lindostraat/room-2427927"
   }
 }
