@@ -21639,6 +21639,14 @@
     "title": "Postjesweg, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/postjesweg/room-2427752"
   },
+  "kamernet:2427754": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-24T09:34:20+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Raden Adjeng Kartinistraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/raden-adjeng-kartinistraat/room-2427754"
+  },
   "kamernet:2427761": {
     "city": "Amsterdam",
     "first_seen": "2026-12-23T10:30:06+00:00",
@@ -21711,6 +21719,14 @@
     "title": "Stromarkt, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/stromarkt/room-2427854"
   },
+  "kamernet:2427874": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-24T09:34:20+00:00",
+    "notified": false,
+    "price": 600,
+    "title": "Echtenstein",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/echtenstein/room-2427874"
+  },
   "kamernet:2427879": {
     "city": "Utrecht",
     "first_seen": "2026-12-23T17:31:37+00:00",
@@ -21726,6 +21742,38 @@
     "price": 975,
     "title": "Wedderborg, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/wedderborg/room-2427888"
+  },
+  "kamernet:2427891": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-24T09:34:20+00:00",
+    "notified": false,
+    "price": 850,
+    "title": "Constant Erzeijstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/constant-erzeijstraat/room-2427891"
+  },
+  "kamernet:2427893": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-24T09:34:20+00:00",
+    "notified": false,
+    "price": 950,
+    "title": "Kardemomweg, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/kardemomweg/room-2427893"
+  },
+  "kamernet:2427900": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-24T09:34:20+00:00",
+    "notified": false,
+    "price": 850,
+    "title": "Sweder van Zuylenweg, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/sweder-van-zuylenweg/room-2427900"
+  },
+  "kamernet:2427904": {
+    "city": "Santpoort-Noord",
+    "first_seen": "2026-12-24T09:34:20+00:00",
+    "notified": false,
+    "price": 950,
+    "title": "Patriciuslaan, Santpoort-Noord",
+    "url": "https://kamernet.nl/en/for-rent/room-santpoort-noord/patriciuslaan/room-2427904"
   },
   "kamernet:2427920": {
     "city": "Utrecht",
@@ -21743,6 +21791,30 @@
     "title": "M.P. Lindostraat, Utrecht",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/mp-lindostraat/room-2427927"
   },
+  "kamernet:2427930": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-24T09:34:20+00:00",
+    "notified": false,
+    "price": 1150,
+    "title": "Johan Huizingalaan, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/johan-huizingalaan/room-2427930"
+  },
+  "kamernet:2427931": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-24T09:34:20+00:00",
+    "notified": false,
+    "price": 950,
+    "title": "Rozenstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/rozenstraat/room-2427931"
+  },
+  "kamernet:2427938": {
+    "city": "Amstelveen",
+    "first_seen": "2026-12-24T09:34:20+00:00",
+    "notified": false,
+    "price": 1100,
+    "title": "Brink, Amstelveen",
+    "url": "https://kamernet.nl/en/for-rent/room-amstelveen/brink/room-2427938"
+  },
   "kamernet:2427945": {
     "city": "Utrecht",
     "first_seen": "2026-12-24T02:47:40+00:00",
@@ -21750,5 +21822,13 @@
     "price": 1050,
     "title": "Weeresteinlaan, Utrecht",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/weeresteinlaan/room-2427945"
+  },
+  "kamernet:2427950": {
+    "city": "Amstelveen",
+    "first_seen": "2026-12-24T09:34:20+00:00",
+    "notified": false,
+    "price": 995,
+    "title": "Dr. Willem Dreesweg, Amstelveen",
+    "url": "https://kamernet.nl/en/for-rent/room-amstelveen/dr-willem-dreesweg/room-2427950"
   }
 }
