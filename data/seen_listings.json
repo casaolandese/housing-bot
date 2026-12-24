@@ -63,14 +63,6 @@
     "title": "Voorstraat, Utrecht",
     "url": "https://directwonen.nl/huurwoningen-huren/utrecht/voorstraat/studio-517744"
   },
-  "directwonen:518017": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-26T11:51:23+00:00",
-    "notified": true,
-    "price": 426,
-    "title": "Tourniairestraat, Amsterdam",
-    "url": "https://directwonen.nl/huurwoningen-huren/amsterdam/tourniairestraat/kamer-518017"
-  },
   "directwonen:518575": {
     "city": "Utrecht",
     "first_seen": "2026-09-07T17:18:54+00:00",
@@ -78,38 +70,6 @@
     "price": 605,
     "title": "Gloriantdreef, Utrecht",
     "url": "https://directwonen.nl/huurwoningen-huren/utrecht/gloriantdreef/kamer-518575"
-  },
-  "directwonen:519797": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-26T14:28:09+00:00",
-    "notified": true,
-    "price": 800,
-    "title": "Amsterdamsestraatweg, Utrecht",
-    "url": "https://directwonen.nl/huurwoningen-huren/utrecht/amsterdamsestraatweg/studio-519797"
-  },
-  "directwonen:519798": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-26T14:28:09+00:00",
-    "notified": false,
-    "price": 1000,
-    "title": "Burgemeester Reigerstraat, Utrecht",
-    "url": "https://directwonen.nl/huurwoningen-huren/utrecht/burgemeester-reigerstraat/studio-519798"
-  },
-  "directwonen:519799": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-26T14:28:09+00:00",
-    "notified": false,
-    "price": 1000,
-    "title": "Burgemeester Reigerstraat, Utrecht",
-    "url": "https://directwonen.nl/huurwoningen-huren/utrecht/burgemeester-reigerstraat/studio-519799"
-  },
-  "directwonen:519817": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-26T14:28:09+00:00",
-    "notified": true,
-    "price": 550,
-    "title": "Homeruslaan, Utrecht",
-    "url": "https://directwonen.nl/huurwoningen-huren/utrecht/homeruslaan/kamer-519817"
   },
   "directwonen:519892": {
     "city": "Utrecht",
@@ -486,6 +446,38 @@
     "price": 995,
     "title": "Rijnenburglaan, Utrecht",
     "url": "https://directwonen.nl/huurwoningen-huren/utrecht/rijnenburglaan/studio-525743"
+  },
+  "directwonen:525781": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-24T16:51:39+00:00",
+    "notified": false,
+    "price": 1150,
+    "title": "Wittevrouwensingel, Utrecht",
+    "url": "https://directwonen.nl/huurwoningen-huren/utrecht/wittevrouwensingel/studio-525781"
+  },
+  "directwonen:525798": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-24T16:51:39+00:00",
+    "notified": false,
+    "price": 925,
+    "title": "Tondenpad, Amsterdam",
+    "url": "https://directwonen.nl/huurwoningen-huren/amsterdam/tondenpad/kamer-525798"
+  },
+  "directwonen:525811": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-24T16:51:39+00:00",
+    "notified": false,
+    "price": 1164,
+    "title": "Jan Van Galenstraat, Amsterdam",
+    "url": "https://directwonen.nl/huurwoningen-huren/amsterdam/jan-van-galenstraat/studio-525811"
+  },
+  "directwonen:525815": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-24T16:51:39+00:00",
+    "notified": true,
+    "price": 900,
+    "title": "Willem Molengraaffstraat, Amsterdam",
+    "url": "https://directwonen.nl/huurwoningen-huren/amsterdam/willem-molengraaffstraat/kamer-525815"
   },
   "kamernet:1795399": {
     "city": "Zaandam",
@@ -871,6 +863,14 @@
     "title": "Fritz Conijnstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/fritz-conijnstraat/room-2367212"
   },
+  "kamernet:2368147": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-24T16:51:39+00:00",
+    "notified": false,
+    "price": 850,
+    "title": "Room in the nature of Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/dorpsweg-ransdorp/room-2368147"
+  },
   "kamernet:2373062": {
     "city": "Amsterdam",
     "first_seen": "2026-09-28T16:06:10+00:00",
@@ -1063,14 +1063,6 @@
     "title": "Ferdinand Bolstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/ferdinand-bolstraat/room-2399077"
   },
-  "kamernet:2399302": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-26T10:08:47+00:00",
-    "notified": true,
-    "price": 600,
-    "title": "Quiet house with spare rooms",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/marguerite-yourcenarstraat/room-2399302"
-  },
   "kamernet:2399328": {
     "city": "Nieuwegein",
     "first_seen": "2026-08-28T21:53:36+00:00",
@@ -1159,14 +1151,6 @@
     "title": "Jan van der Heijdenstraat, Hilversum",
     "url": "https://kamernet.nl/en/for-rent/room-hilversum/jan-van-der-heijdenstraat/room-2401918"
   },
-  "kamernet:2402082": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-26T10:08:47+00:00",
-    "notified": false,
-    "price": 1200,
-    "title": "Spuistraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/spuistraat/room-2402082"
-  },
   "kamernet:2402105": {
     "city": "Amsterdam",
     "first_seen": "2026-09-18T11:54:05+00:00",
@@ -1174,14 +1158,6 @@
     "price": 820,
     "title": "Spacious room in large appartment",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/h-cleyndertweg/room-2402105"
-  },
-  "kamernet:2402135": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-26T11:51:23+00:00",
-    "notified": false,
-    "price": 1050,
-    "title": "Van der Mondestraat, Utrecht",
-    "url": "https://kamernet.nl/en/for-rent/room-utrecht/van-der-mondestraat/room-2402135"
   },
   "kamernet:2402209": {
     "city": "Utrecht",
@@ -1191,62 +1167,6 @@
     "title": "Studentenkamer te huur aan de Johannes",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/johannes-uitenbogaertstraat/room-2402209"
   },
-  "kamernet:2402276": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-26T10:08:47+00:00",
-    "notified": true,
-    "price": 520,
-    "title": "Twee kamers beschikbaar voor studenten",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/james-rosskade/room-2402276"
-  },
-  "kamernet:2402328": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-26T10:08:47+00:00",
-    "notified": false,
-    "price": 1300,
-    "title": "Elzenhagensingel, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/elzenhagensingel/room-2402328"
-  },
-  "kamernet:2402330": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-26T10:08:47+00:00",
-    "notified": false,
-    "price": 1400,
-    "title": "Koningin Wilhelminaplein, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/koningin-wilhelminaplein/room-2402330"
-  },
-  "kamernet:2402342": {
-    "city": "Hillegom",
-    "first_seen": "2026-08-26T10:08:47+00:00",
-    "notified": false,
-    "price": 600,
-    "title": "Lijsterbeslaan, Hillegom",
-    "url": "https://kamernet.nl/en/for-rent/room-hillegom/lijsterbeslaan/room-2402342"
-  },
-  "kamernet:2402369": {
-    "city": "Hilversum",
-    "first_seen": "2026-08-26T11:51:23+00:00",
-    "notified": false,
-    "price": 795,
-    "title": "Geuzenweg, Hilversum",
-    "url": "https://kamernet.nl/en/for-rent/room-hilversum/geuzenweg/room-2402369"
-  },
-  "kamernet:2402370": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-26T11:51:23+00:00",
-    "notified": true,
-    "price": 650,
-    "title": "Looking for a decent tenant",
-    "url": "https://kamernet.nl/en/for-rent/room-utrecht/livingstonelaan/room-2402370"
-  },
-  "kamernet:2402371": {
-    "city": "Amstelveen",
-    "first_seen": "2026-08-26T11:51:23+00:00",
-    "notified": false,
-    "price": 1400,
-    "title": "Top Naefflaan, Amstelveen",
-    "url": "https://kamernet.nl/en/for-rent/room-amstelveen/top-naefflaan/room-2402371"
-  },
   "kamernet:2402380": {
     "city": "Amsterdam",
     "first_seen": "2026-08-28T00:58:45+00:00",
@@ -1254,30 +1174,6 @@
     "price": 800,
     "title": "Room for rent in Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/reigersbos/room-2402380"
-  },
-  "kamernet:2402382": {
-    "city": "Hilversum",
-    "first_seen": "2026-08-26T14:28:09+00:00",
-    "notified": false,
-    "price": 440,
-    "title": "2e Nieuwstraat, Hilversum",
-    "url": "https://kamernet.nl/en/for-rent/room-hilversum/2e-nieuwstraat/room-2402382"
-  },
-  "kamernet:2402385": {
-    "city": "Hilversum",
-    "first_seen": "2026-08-26T14:28:09+00:00",
-    "notified": false,
-    "price": 475,
-    "title": "2e Nieuwstraat, Hilversum",
-    "url": "https://kamernet.nl/en/for-rent/room-hilversum/2e-nieuwstraat/room-2402385"
-  },
-  "kamernet:2402396": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-26T14:28:09+00:00",
-    "notified": false,
-    "price": 1250,
-    "title": "C. van Eesterenlaan, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/c-van-eesterenlaan/room-2402396"
   },
   "kamernet:2402456": {
     "city": "Amsterdam",
@@ -21575,6 +21471,14 @@
     "title": "Westerstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/westerstraat/room-2427677"
   },
+  "kamernet:2427678": {
+    "city": "Hilversum",
+    "first_seen": "2026-12-24T16:51:39+00:00",
+    "notified": false,
+    "price": 675,
+    "title": "Duivenstraat, Hilversum",
+    "url": "https://kamernet.nl/en/for-rent/room-hilversum/duivenstraat/room-2427678"
+  },
   "kamernet:2427683": {
     "city": "Hilversum",
     "first_seen": "2026-12-23T10:30:06+00:00",
@@ -21830,5 +21734,21 @@
     "price": 995,
     "title": "Dr. Willem Dreesweg, Amstelveen",
     "url": "https://kamernet.nl/en/for-rent/room-amstelveen/dr-willem-dreesweg/room-2427950"
+  },
+  "kamernet:2427957": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-24T16:51:39+00:00",
+    "notified": false,
+    "price": 890,
+    "title": "Oudegracht, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/oudegracht/room-2427957"
+  },
+  "kamernet:2427980": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-24T16:51:39+00:00",
+    "notified": false,
+    "price": 1010,
+    "title": "Kleiburg, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/kleiburg/room-2427980"
   }
 }
