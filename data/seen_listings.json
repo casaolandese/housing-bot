@@ -21742,5 +21742,13 @@
     "price": 575,
     "title": "M.P. Lindostraat, Utrecht",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/mp-lindostraat/room-2427927"
+  },
+  "kamernet:2427945": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-24T02:47:40+00:00",
+    "notified": false,
+    "price": 1050,
+    "title": "Weeresteinlaan, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/weeresteinlaan/room-2427945"
   }
 }
