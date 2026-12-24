@@ -21750,5 +21750,13 @@
     "price": 1010,
     "title": "Kleiburg, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/kleiburg/room-2427980"
+  },
+  "kamernet:2428092": {
+    "city": "Bunnik",
+    "first_seen": "2026-12-24T21:55:09+00:00",
+    "notified": false,
+    "price": 945,
+    "title": "Schrijnwerkershof, Bunnik",
+    "url": "https://kamernet.nl/en/for-rent/room-bunnik/schrijnwerkershof/room-2428092"
   }
 }
