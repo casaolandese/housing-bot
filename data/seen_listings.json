@@ -17655,6 +17655,14 @@
     "title": "Achterom, Hilversum",
     "url": "https://kamernet.nl/en/for-rent/room-hilversum/achterom/room-2423180"
   },
+  "kamernet:2423181": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-25T02:20:53+00:00",
+    "notified": false,
+    "price": 900,
+    "title": "Eurokade, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/eurokade/room-2423181"
+  },
   "kamernet:2423193": {
     "city": "Amsterdam",
     "first_seen": "2026-12-04T09:49:19+00:00",
