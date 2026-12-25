@@ -21759,6 +21759,22 @@
     "title": "Kleiburg, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/kleiburg/room-2427980"
   },
+  "kamernet:2428047": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-25T09:24:19+00:00",
+    "notified": false,
+    "price": 995,
+    "title": "Bijlmerdreef, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bijlmerdreef/room-2428047"
+  },
+  "kamernet:2428060": {
+    "city": "Haarlem",
+    "first_seen": "2026-12-25T09:24:19+00:00",
+    "notified": false,
+    "price": 1200,
+    "title": "Engelandlaan, Haarlem",
+    "url": "https://kamernet.nl/en/for-rent/room-haarlem/engelandlaan/room-2428060"
+  },
   "kamernet:2428092": {
     "city": "Bunnik",
     "first_seen": "2026-12-24T21:55:09+00:00",
