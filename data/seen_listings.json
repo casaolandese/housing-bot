@@ -21774,5 +21774,21 @@
     "price": 837,
     "title": "Johan Ramaerstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/johan-ramaerstraat/room-2428201"
+  },
+  "kamernet:2428223": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-26T19:29:56+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Lumeijstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/lumeijstraat/room-2428223"
+  },
+  "kamernet:2428224": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-26T19:29:56+00:00",
+    "notified": false,
+    "price": 1480,
+    "title": "Zoomstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/zoomstraat/room-2428224"
   }
 }
