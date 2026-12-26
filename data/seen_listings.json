@@ -639,6 +639,14 @@
     "title": "Gedempte Gracht, Zaandam",
     "url": "https://kamernet.nl/en/for-rent/room-zaandam/gedempte-gracht/room-2270778"
   },
+  "kamernet:2295723": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-26T15:13:31+00:00",
+    "notified": false,
+    "price": 650,
+    "title": "Haarlemmerweg, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/haarlemmerweg/room-2295723"
+  },
   "kamernet:2299459": {
     "city": "Amsterdam",
     "first_seen": "2026-10-07T13:49:24+00:00",
@@ -21079,6 +21087,14 @@
     "title": "Muiderbos, Hoofddorp",
     "url": "https://kamernet.nl/en/for-rent/room-hoofddorp/muiderbos/room-2427265"
   },
+  "kamernet:2427293": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-26T15:13:31+00:00",
+    "notified": false,
+    "price": 1100,
+    "title": "Lange Leidsedwarsstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/lange-leidsedwarsstraat/room-2427293"
+  },
   "kamernet:2427308": {
     "city": "Amsterdam",
     "first_seen": "2026-12-21T16:01:14+00:00",
@@ -21726,5 +21742,37 @@
     "price": 475,
     "title": "Aalsmeerderweg, Aalsmeer",
     "url": "https://kamernet.nl/en/for-rent/room-aalsmeer/aalsmeerderweg/room-2428171"
+  },
+  "kamernet:2428183": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-26T15:13:31+00:00",
+    "notified": false,
+    "price": 1150,
+    "title": "Wigbolt Ripperdastraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/wigbolt-ripperdastraat/room-2428183"
+  },
+  "kamernet:2428187": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-26T15:13:31+00:00",
+    "notified": false,
+    "price": 850,
+    "title": "Nachtwachtlaan, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/nachtwachtlaan/room-2428187"
+  },
+  "kamernet:2428199": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-26T15:13:31+00:00",
+    "notified": false,
+    "price": 1200,
+    "title": "Ben van Meerendonkstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/ben-van-meerendonkstraat/room-2428199"
+  },
+  "kamernet:2428201": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-26T15:13:31+00:00",
+    "notified": false,
+    "price": 837,
+    "title": "Johan Ramaerstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/johan-ramaerstraat/room-2428201"
   }
 }
