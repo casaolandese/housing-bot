@@ -21559,6 +21559,38 @@
     "title": "Zoomstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/zoomstraat/room-2428224"
   },
+  "kamernet:2428227": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-27T09:20:58+00:00",
+    "notified": false,
+    "price": 1500,
+    "title": "Ladogameerhof, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/ladogameerhof/room-2428227"
+  },
+  "kamernet:2428231": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-27T09:20:58+00:00",
+    "notified": false,
+    "price": 1100,
+    "title": "Malvastraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/malvastraat/room-2428231"
+  },
+  "kamernet:2428239": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-27T09:20:58+00:00",
+    "notified": false,
+    "price": 1000,
+    "title": "Srefidensiplein, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/srefidensiplein/room-2428239"
+  },
+  "kamernet:2428247": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-27T09:20:58+00:00",
+    "notified": false,
+    "price": 1095,
+    "title": "Oostelijke Handelskade, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/oostelijke-handelskade/room-2428247"
+  },
   "kamernet:2428248": {
     "city": "Hoofddorp",
     "first_seen": "2026-12-26T22:59:51+00:00",
@@ -21566,5 +21598,53 @@
     "price": 1300,
     "title": "Nijverheidsstraat, Hoofddorp",
     "url": "https://kamernet.nl/en/for-rent/room-hoofddorp/nijverheidsstraat/room-2428248"
+  },
+  "kamernet:2428250": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-27T09:20:58+00:00",
+    "notified": false,
+    "price": 1200,
+    "title": "Wolbrantskerkweg, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/wolbrantskerkweg/room-2428250"
+  },
+  "kamernet:2428260": {
+    "city": "Almere",
+    "first_seen": "2026-12-27T09:20:58+00:00",
+    "notified": false,
+    "price": 790,
+    "title": "Musicalstraat, Almere",
+    "url": "https://kamernet.nl/en/for-rent/room-almere/musicalstraat/room-2428260"
+  },
+  "kamernet:2428261": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-27T09:20:58+00:00",
+    "notified": false,
+    "price": 1000,
+    "title": "Hoofdweg, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hoofdweg/room-2428261"
+  },
+  "kamernet:2428262": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-27T09:20:58+00:00",
+    "notified": false,
+    "price": 850,
+    "title": "Hoofdweg, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hoofdweg/room-2428262"
+  },
+  "kamernet:2428264": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-27T09:20:58+00:00",
+    "notified": false,
+    "price": 1100,
+    "title": "Nickeriestraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/nickeriestraat/room-2428264"
+  },
+  "kamernet:2428274": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-27T09:20:58+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Retiefstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/retiefstraat/room-2428274"
   }
 }
