@@ -1079,14 +1079,6 @@
     "title": "Lambertus Zijlplein, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/lambertus-zijlplein/room-2399807"
   },
-  "kamernet:2400361": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-29T10:08:39+00:00",
-    "notified": false,
-    "price": 1081,
-    "title": "Frans Halsstraat, Utrecht",
-    "url": "https://kamernet.nl/en/for-rent/room-utrecht/frans-halsstraat/room-2400361"
-  },
   "kamernet:2400519": {
     "city": "Amsterdam",
     "first_seen": "2026-11-18T18:23:58+00:00",
@@ -1126,14 +1118,6 @@
     "price": 1000,
     "title": "Zijkanaal F Oost, Halfweg",
     "url": "https://kamernet.nl/en/for-rent/room-halfweg/zijkanaal-f-oost/room-2401383"
-  },
-  "kamernet:2401644": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-29T11:52:00+00:00",
-    "notified": false,
-    "price": 1300,
-    "title": "Hugo de Vrieslaan, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hugo-de-vrieslaan/room-2401644"
   },
   "kamernet:2401897": {
     "city": "Hilversum",
@@ -1191,62 +1175,6 @@
     "title": "Room for in Almere",
     "url": "https://kamernet.nl/en/for-rent/room-almere/workumstraat/room-2402847"
   },
-  "kamernet:2402912": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-29T10:21:54+00:00",
-    "notified": false,
-    "price": 999,
-    "title": "Eef Kamerbeekstraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/eef-kamerbeekstraat/room-2402912"
-  },
-  "kamernet:2402945": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-29T10:38:38+00:00",
-    "notified": false,
-    "price": 1000,
-    "title": "Ochtenhof, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/ochtenhof/room-2402945"
-  },
-  "kamernet:2402971": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-29T10:38:38+00:00",
-    "notified": false,
-    "price": 1000,
-    "title": "Hoekenes, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hoekenes/room-2402971"
-  },
-  "kamernet:2402974": {
-    "city": "Almere",
-    "first_seen": "2026-08-29T10:38:38+00:00",
-    "notified": false,
-    "price": 950,
-    "title": "Smildestraat, Almere",
-    "url": "https://kamernet.nl/en/for-rent/room-almere/smildestraat/room-2402974"
-  },
-  "kamernet:2402993": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-29T10:38:38+00:00",
-    "notified": false,
-    "price": 1000,
-    "title": "Van Woustraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/van-woustraat/room-2402993"
-  },
-  "kamernet:2402994": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-29T09:38:32+00:00",
-    "notified": false,
-    "price": 1080,
-    "title": "Van Woustraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/van-woustraat/room-2402994"
-  },
-  "kamernet:2403020": {
-    "city": "Haarlem",
-    "first_seen": "2026-08-29T11:52:00+00:00",
-    "notified": true,
-    "price": 830,
-    "title": "2 rooms close  to trainstation",
-    "url": "https://kamernet.nl/en/for-rent/room-haarlem/jan-gijzenkade/room-2403020"
-  },
   "kamernet:2403021": {
     "city": "Diemen",
     "first_seen": "2026-09-02T15:46:39+00:00",
@@ -1255,38 +1183,6 @@
     "title": "van Dijkstraat, Diemen",
     "url": "https://kamernet.nl/en/for-rent/room-diemen/van-dijkstraat/room-2403021"
   },
-  "kamernet:2403030": {
-    "city": "Volendam",
-    "first_seen": "2026-08-29T11:38:31+00:00",
-    "notified": false,
-    "price": 650,
-    "title": "Zuideinde, Volendam",
-    "url": "https://kamernet.nl/en/for-rent/room-volendam/zuideinde/room-2403030"
-  },
-  "kamernet:2403033": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-29T11:52:00+00:00",
-    "notified": false,
-    "price": 1100,
-    "title": "Gaasterlandstraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/gaasterlandstraat/room-2403033"
-  },
-  "kamernet:2403036": {
-    "city": "Volendam",
-    "first_seen": "2026-08-29T12:38:39+00:00",
-    "notified": false,
-    "price": 500,
-    "title": "Zuideinde, Volendam",
-    "url": "https://kamernet.nl/en/for-rent/room-volendam/zuideinde/room-2403036"
-  },
-  "kamernet:2403041": {
-    "city": "Nieuwegein",
-    "first_seen": "2026-08-29T13:21:51+00:00",
-    "notified": false,
-    "price": 450,
-    "title": "Room for rent Stevensgaarde Nieuwegein",
-    "url": "https://kamernet.nl/en/for-rent/room-nieuwegein/stevensgaarde/room-2403041"
-  },
   "kamernet:2403043": {
     "city": "Amsterdam",
     "first_seen": "2026-09-01T12:32:32+00:00",
@@ -1294,14 +1190,6 @@
     "price": 1070,
     "title": "Baden Powellweg, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/baden-powellweg/room-2403043"
-  },
-  "kamernet:2403048": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-29T13:38:37+00:00",
-    "notified": false,
-    "price": 900,
-    "title": "John Franklinstraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/john-franklinstraat/room-2403048"
   },
   "kamernet:2403058": {
     "city": "Amsterdam",
@@ -21415,6 +21303,14 @@
     "title": "Bijlmerdreef, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bijlmerdreef/room-2428047"
   },
+  "kamernet:2428050": {
+    "city": "De Bilt",
+    "first_seen": "2026-12-27T16:30:45+00:00",
+    "notified": false,
+    "price": 950,
+    "title": "Noordweg, De Bilt",
+    "url": "https://kamernet.nl/en/for-rent/room-de-bilt/noordweg/room-2428050"
+  },
   "kamernet:2428060": {
     "city": "Haarlem",
     "first_seen": "2026-12-25T09:24:19+00:00",
@@ -21646,5 +21542,125 @@
     "price": 750,
     "title": "Retiefstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/retiefstraat/room-2428274"
+  },
+  "kamernet:2428293": {
+    "city": "Driebergen-Rijsenburg",
+    "first_seen": "2026-12-27T16:30:45+00:00",
+    "notified": false,
+    "price": 695,
+    "title": "Traaij, Driebergen-Rijsenburg",
+    "url": "https://kamernet.nl/en/for-rent/room-driebergen-rijsenburg/traaij/room-2428293"
+  },
+  "kamernet:2428294": {
+    "city": "Uithoorn",
+    "first_seen": "2026-12-27T16:30:45+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Colijnlaan, Uithoorn",
+    "url": "https://kamernet.nl/en/for-rent/room-uithoorn/colijnlaan/room-2428294"
+  },
+  "kamernet:2428297": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-27T16:30:45+00:00",
+    "notified": false,
+    "price": 980,
+    "title": "Hoekenes, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hoekenes/room-2428297"
+  },
+  "kamernet:2428304": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-27T16:30:45+00:00",
+    "notified": false,
+    "price": 1150,
+    "title": "Markelerbergpad, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/markelerbergpad/room-2428304"
+  },
+  "kamernet:2428307": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-27T16:30:45+00:00",
+    "notified": false,
+    "price": 1250,
+    "title": "Herengracht, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/herengracht/room-2428307"
+  },
+  "kamernet:2428308": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-27T16:30:45+00:00",
+    "notified": false,
+    "price": 450,
+    "title": "M.C. Addicksstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/mc-addicksstraat/room-2428308"
+  },
+  "kamernet:2428316": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-27T16:30:45+00:00",
+    "notified": false,
+    "price": 930,
+    "title": "Dijkgraafplein, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/dijkgraafplein/room-2428316"
+  },
+  "kamernet:2428340": {
+    "city": "Beverwijk",
+    "first_seen": "2026-12-27T16:30:45+00:00",
+    "notified": false,
+    "price": 730,
+    "title": "Meerstraat, Beverwijk",
+    "url": "https://kamernet.nl/en/for-rent/room-beverwijk/meerstraat/room-2428340"
+  },
+  "kamernet:2428348": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-27T16:30:45+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Eastonstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/eastonstraat/room-2428348"
+  },
+  "kamernet:2428349": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-27T16:30:45+00:00",
+    "notified": false,
+    "price": 720,
+    "title": "Bovenover, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/bovenover/room-2428349"
+  },
+  "kamernet:2428364": {
+    "city": "Zaandam",
+    "first_seen": "2026-12-27T16:30:45+00:00",
+    "notified": false,
+    "price": 900,
+    "title": "Grootscheepmakersstraat, Zaandam",
+    "url": "https://kamernet.nl/en/for-rent/room-zaandam/grootscheepmakersstraat/room-2428364"
+  },
+  "kamernet:2428374": {
+    "city": "Almere",
+    "first_seen": "2026-12-27T16:30:45+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Duke Ellingtonstraat, Almere",
+    "url": "https://kamernet.nl/en/for-rent/room-almere/duke-ellingtonstraat/room-2428374"
+  },
+  "kamernet:2428376": {
+    "city": "Amstelveen",
+    "first_seen": "2026-12-27T16:30:45+00:00",
+    "notified": false,
+    "price": 1100,
+    "title": "Guido van Dethlaan, Amstelveen",
+    "url": "https://kamernet.nl/en/for-rent/room-amstelveen/guido-van-dethlaan/room-2428376"
+  },
+  "kamernet:2428377": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-27T16:30:45+00:00",
+    "notified": false,
+    "price": 740,
+    "title": "Kievitdwarsstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/kievitdwarsstraat/room-2428377"
+  },
+  "kamernet:2428378": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-27T16:30:45+00:00",
+    "notified": false,
+    "price": 1500,
+    "title": "Nieuwezijds Voorburgwal, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/nieuwezijds-voorburgwal/room-2428378"
   }
 }
