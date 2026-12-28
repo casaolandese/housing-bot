@@ -1199,22 +1199,6 @@
     "title": "Weteringschans, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/weteringschans/room-2403058"
   },
-  "kamernet:2403092": {
-    "city": "Amsterdam",
-    "first_seen": "2026-08-29T17:38:30+00:00",
-    "notified": false,
-    "price": 1600,
-    "title": "Derde Oosterparkstraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/derde-oosterparkstraat/room-2403092"
-  },
-  "kamernet:2403099": {
-    "city": "Zaandam",
-    "first_seen": "2026-08-29T17:38:30+00:00",
-    "notified": false,
-    "price": 950,
-    "title": "H Gerhardstraat, Zaandam",
-    "url": "https://kamernet.nl/en/for-rent/room-zaandam/h-gerhardstraat/room-2403099"
-  },
   "kamernet:2403100": {
     "city": "Wormerveer",
     "first_seen": "2026-08-30T14:41:32+00:00",
@@ -1222,14 +1206,6 @@
     "price": 820,
     "title": "Stationsstraat, Wormerveer",
     "url": "https://kamernet.nl/en/for-rent/room-wormerveer/stationsstraat/room-2403100"
-  },
-  "kamernet:2403111": {
-    "city": "Utrecht",
-    "first_seen": "2026-08-29T17:38:30+00:00",
-    "notified": true,
-    "price": 800,
-    "title": "Advertentie tekst ENGLISH (1 MAAND HUUR) Kamernet",
-    "url": "https://kamernet.nl/en/for-rent/room-utrecht/milosdreef/room-2403111"
   },
   "kamernet:2403121": {
     "city": "Utrecht",
@@ -21591,6 +21567,14 @@
     "title": "M.C. Addicksstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/mc-addicksstraat/room-2428308"
   },
+  "kamernet:2428310": {
+    "city": "Amstelveen",
+    "first_seen": "2026-12-28T07:57:24+00:00",
+    "notified": false,
+    "price": 510,
+    "title": "Hueseplein, Amstelveen",
+    "url": "https://kamernet.nl/en/for-rent/room-amstelveen/hueseplein/room-2428310"
+  },
   "kamernet:2428316": {
     "city": "Amsterdam",
     "first_seen": "2026-12-27T16:30:45+00:00",
@@ -21606,6 +21590,14 @@
     "price": 730,
     "title": "Meerstraat, Beverwijk",
     "url": "https://kamernet.nl/en/for-rent/room-beverwijk/meerstraat/room-2428340"
+  },
+  "kamernet:2428341": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-28T07:57:24+00:00",
+    "notified": false,
+    "price": 800,
+    "title": "Teherandreef, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/teherandreef/room-2428341"
   },
   "kamernet:2428348": {
     "city": "Amsterdam",
@@ -21662,5 +21654,53 @@
     "price": 1500,
     "title": "Nieuwezijds Voorburgwal, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/nieuwezijds-voorburgwal/room-2428378"
+  },
+  "kamernet:2428386": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-28T07:57:24+00:00",
+    "notified": false,
+    "price": 900,
+    "title": "Johan Huizingalaan, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/johan-huizingalaan/room-2428386"
+  },
+  "kamernet:2428389": {
+    "city": "Diemen",
+    "first_seen": "2026-12-28T07:57:24+00:00",
+    "notified": false,
+    "price": 1450,
+    "title": "Prins Hendrikkade, Diemen",
+    "url": "https://kamernet.nl/en/for-rent/room-diemen/prins-hendrikkade/room-2428389"
+  },
+  "kamernet:2428429": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-28T07:57:24+00:00",
+    "notified": false,
+    "price": 1300,
+    "title": "Hoekenes, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hoekenes/room-2428429"
+  },
+  "kamernet:2428440": {
+    "city": "Haarlem",
+    "first_seen": "2026-12-28T07:57:24+00:00",
+    "notified": false,
+    "price": 1100,
+    "title": "Engelandlaan, Haarlem",
+    "url": "https://kamernet.nl/en/for-rent/room-haarlem/engelandlaan/room-2428440"
+  },
+  "kamernet:2428441": {
+    "city": "Haarlem",
+    "first_seen": "2026-12-28T07:57:24+00:00",
+    "notified": false,
+    "price": 1250,
+    "title": "Engelandlaan, Haarlem",
+    "url": "https://kamernet.nl/en/for-rent/room-haarlem/engelandlaan/room-2428441"
+  },
+  "kamernet:2428442": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-28T07:57:24+00:00",
+    "notified": false,
+    "price": 1049,
+    "title": "Fregatstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/fregatstraat/room-2428442"
   }
 }
