@@ -21702,5 +21702,13 @@
     "price": 1100,
     "title": "Ben van Meerendonkstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/ben-van-meerendonkstraat/room-2428794"
+  },
+  "kamernet:2428870": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-29T22:50:54+00:00",
+    "notified": false,
+    "price": 550,
+    "title": "Corversbosstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/corversbosstraat/room-2428870"
   }
 }
