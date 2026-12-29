@@ -21638,5 +21638,13 @@
     "price": 450,
     "title": "Ir. Lelyweg, Haarlem",
     "url": "https://kamernet.nl/en/for-rent/room-haarlem/ir-lelyweg/room-2428606"
+  },
+  "kamernet:2428641": {
+    "city": "Haarlem",
+    "first_seen": "2026-12-29T02:17:25+00:00",
+    "notified": false,
+    "price": 900,
+    "title": "Raaks, Haarlem",
+    "url": "https://kamernet.nl/en/for-rent/room-haarlem/raaks/room-2428641"
   }
 }
