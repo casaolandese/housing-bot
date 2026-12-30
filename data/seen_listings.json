@@ -21694,5 +21694,13 @@
     "price": 725,
     "title": "Johan van Oldenbarneveltlaan, Zeist",
     "url": "https://kamernet.nl/en/for-rent/room-zeist/johan-van-oldenbarneveltlaan/room-2429023"
+  },
+  "kamernet:2429052": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-30T23:58:40+00:00",
+    "notified": false,
+    "price": 850,
+    "title": "Amsterdamsestraatweg, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/amsterdamsestraatweg/room-2429052"
   }
 }
