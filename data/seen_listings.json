@@ -1191,14 +1191,6 @@
     "title": "Kamer voor Nederlandse studenten !",
     "url": "https://kamernet.nl/en/for-rent/room-zeist/burgemeester-patijnlaan/room-2403132"
   },
-  "kamernet:2403387": {
-    "city": "Zaandam",
-    "first_seen": "2026-09-01T08:36:59+00:00",
-    "notified": false,
-    "price": 1050,
-    "title": "Zeemansstraat, Zaandam",
-    "url": "https://kamernet.nl/en/for-rent/room-zaandam/zeemansstraat/room-2403387"
-  },
   "kamernet:2403391": {
     "city": "Amsterdam",
     "first_seen": "2026-09-10T10:44:37+00:00",
@@ -1206,38 +1198,6 @@
     "price": 1100,
     "title": "Blasiusstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/blasiusstraat/room-2403391"
-  },
-  "kamernet:2403434": {
-    "city": "Montfoort",
-    "first_seen": "2026-09-01T08:36:59+00:00",
-    "notified": false,
-    "price": 550,
-    "title": "Keizerstraat, Montfoort",
-    "url": "https://kamernet.nl/en/for-rent/room-montfoort/keizerstraat/room-2403434"
-  },
-  "kamernet:2403460": {
-    "city": "Amsterdam",
-    "first_seen": "2026-09-01T09:52:32+00:00",
-    "notified": false,
-    "price": 1400,
-    "title": "Nieuwe Herengracht, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/nieuwe-herengracht/room-2403460"
-  },
-  "kamernet:2403501": {
-    "city": "Amsterdam",
-    "first_seen": "2026-09-01T08:36:59+00:00",
-    "notified": false,
-    "price": 1700,
-    "title": "Spuistraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/spuistraat/room-2403501"
-  },
-  "kamernet:2403507": {
-    "city": "Amsterdam",
-    "first_seen": "2026-09-01T08:53:12+00:00",
-    "notified": false,
-    "price": 1250,
-    "title": "Uitgeeststraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/uitgeeststraat/room-2403507"
   },
   "kamernet:2403541": {
     "city": "Amsterdam",
@@ -1247,14 +1207,6 @@
     "title": "Laan van Vlaanderen, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/laan-van-vlaanderen/room-2403541"
   },
-  "kamernet:2403542": {
-    "city": "Amsterdam",
-    "first_seen": "2026-09-01T08:53:12+00:00",
-    "notified": true,
-    "price": 875,
-    "title": "ROOM IN amsterdam nieuw sloten",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/laan-van-vlaanderen/room-2403542"
-  },
   "kamernet:2403566": {
     "city": "Amsterdam",
     "first_seen": "2026-09-07T14:45:30+00:00",
@@ -1262,22 +1214,6 @@
     "price": 700,
     "title": "Its a shared apartment",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/leenhofstraat/room-2403566"
-  },
-  "kamernet:2403580": {
-    "city": "Bussum",
-    "first_seen": "2026-09-01T09:16:59+00:00",
-    "notified": false,
-    "price": 57,
-    "title": "Generaal de la Reijlaan, Bussum",
-    "url": "https://kamernet.nl/en/for-rent/room-bussum/generaal-de-la-reijlaan/room-2403580"
-  },
-  "kamernet:2403610": {
-    "city": "Amsterdam",
-    "first_seen": "2026-09-01T10:17:12+00:00",
-    "notified": false,
-    "price": 875,
-    "title": "I am looking for a female housemate who speaks Spa",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/koornhorst/room-2403610"
   },
   "kamernet:2403638": {
     "city": "Amsterdam",
@@ -21703,6 +21639,22 @@
     "title": "Ben van Meerendonkstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/ben-van-meerendonkstraat/room-2428794"
   },
+  "kamernet:2428818": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-30T11:10:29+00:00",
+    "notified": false,
+    "price": 1175,
+    "title": "Cornelis van Vollenhovenstraat, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/cornelis-van-vollenhovenstraat/room-2428818"
+  },
+  "kamernet:2428835": {
+    "city": "Driebergen-Rijsenburg",
+    "first_seen": "2026-12-30T11:10:29+00:00",
+    "notified": false,
+    "price": 550,
+    "title": "Groenhoek, Driebergen-Rijsenburg",
+    "url": "https://kamernet.nl/en/for-rent/room-driebergen-rijsenburg/groenhoek/room-2428835"
+  },
   "kamernet:2428870": {
     "city": "Amsterdam",
     "first_seen": "2026-12-29T22:50:54+00:00",
@@ -21710,5 +21662,45 @@
     "price": 550,
     "title": "Corversbosstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/corversbosstraat/room-2428870"
+  },
+  "kamernet:2428883": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-30T11:10:29+00:00",
+    "notified": false,
+    "price": 1050,
+    "title": "Elzenhagensingel, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/elzenhagensingel/room-2428883"
+  },
+  "kamernet:2428900": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-30T11:10:29+00:00",
+    "notified": false,
+    "price": 925,
+    "title": "Jarasingel, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/jarasingel/room-2428900"
+  },
+  "kamernet:2428910": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-30T11:10:29+00:00",
+    "notified": false,
+    "price": 925,
+    "title": "Wulverhorstlaan, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/wulverhorstlaan/room-2428910"
+  },
+  "kamernet:2428914": {
+    "city": "Diemen",
+    "first_seen": "2026-12-30T11:10:29+00:00",
+    "notified": false,
+    "price": 750,
+    "title": "Rietzangerweg, Diemen",
+    "url": "https://kamernet.nl/en/for-rent/room-diemen/rietzangerweg/room-2428914"
+  },
+  "kamernet:2428935": {
+    "city": "Amsterdam",
+    "first_seen": "2026-12-30T11:10:29+00:00",
+    "notified": false,
+    "price": 850,
+    "title": "Dijkgraafplein, Amsterdam",
+    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/dijkgraafplein/room-2428935"
   }
 }
