@@ -1175,14 +1175,6 @@
     "title": "Room for in Almere",
     "url": "https://kamernet.nl/en/for-rent/room-almere/workumstraat/room-2402847"
   },
-  "kamernet:2403021": {
-    "city": "Diemen",
-    "first_seen": "2026-09-02T15:46:39+00:00",
-    "notified": false,
-    "price": 1350,
-    "title": "van Dijkstraat, Diemen",
-    "url": "https://kamernet.nl/en/for-rent/room-diemen/van-dijkstraat/room-2403021"
-  },
   "kamernet:2403132": {
     "city": "Zeist",
     "first_seen": "2026-09-07T15:43:39+00:00",
@@ -1215,14 +1207,6 @@
     "title": "Its a shared apartment",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/leenhofstraat/room-2403566"
   },
-  "kamernet:2403664": {
-    "city": "Amsterdam",
-    "first_seen": "2026-09-02T14:38:11+00:00",
-    "notified": true,
-    "price": 825,
-    "title": "Room for rent Amsterdam (registration possible!)",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/hiraistraat/room-2403664"
-  },
   "kamernet:2403741": {
     "city": "Amsterdam",
     "first_seen": "2026-09-26T09:48:09+00:00",
@@ -1230,14 +1214,6 @@
     "price": 850,
     "title": "Dear becoming renter",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/wannepad/room-2403741"
-  },
-  "kamernet:2403908": {
-    "city": "Amsterdam",
-    "first_seen": "2026-09-02T14:38:11+00:00",
-    "notified": false,
-    "price": 1300,
-    "title": "Herengracht, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/herengracht/room-2403908"
   },
   "kamernet:2403961": {
     "city": "Amsterdam",
@@ -21694,5 +21670,29 @@
     "price": 1000,
     "title": "Johan Coltermanpad, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/johan-coltermanpad/room-2429167"
+  },
+  "kamernet:2429176": {
+    "city": "Utrecht",
+    "first_seen": "2026-12-31T21:00:34+00:00",
+    "notified": false,
+    "price": 570,
+    "title": "Celebesstraat, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/celebesstraat/room-2429176"
+  },
+  "kamernet:2429179": {
+    "city": "IJmuiden",
+    "first_seen": "2026-12-31T21:00:34+00:00",
+    "notified": false,
+    "price": 850,
+    "title": "Leeuweriklaan, IJmuiden",
+    "url": "https://kamernet.nl/en/for-rent/room-ijmuiden/leeuweriklaan/room-2429179"
+  },
+  "kamernet:2429180": {
+    "city": "Haarlem",
+    "first_seen": "2026-12-31T21:00:34+00:00",
+    "notified": false,
+    "price": 850,
+    "title": "Waldeck Pyrmontstraat, Haarlem",
+    "url": "https://kamernet.nl/en/for-rent/room-haarlem/waldeck-pyrmontstraat/room-2429180"
   }
 }
