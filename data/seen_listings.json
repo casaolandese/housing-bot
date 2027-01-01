@@ -903,14 +903,6 @@
     "title": "Oosterweg, Leimuiden",
     "url": "https://kamernet.nl/en/for-rent/room-leimuiden/oosterweg/room-2375523"
   },
-  "kamernet:2375764": {
-    "city": "Amsterdam",
-    "first_seen": "2026-09-03T09:21:46+00:00",
-    "notified": false,
-    "price": 800,
-    "title": "Independent studio with own kitchen and bathroom",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/juttepeerpad/room-2375764"
-  },
   "kamernet:2380400": {
     "city": "Amstelveen",
     "first_seen": "2026-09-11T14:44:35+00:00",
@@ -1038,14 +1030,6 @@
     "price": 1450,
     "title": "Admiraal De Ruijterweg, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/admiraal-de-ruijterweg/room-2396401"
-  },
-  "kamernet:2396846": {
-    "city": "Amsterdam",
-    "first_seen": "2026-09-03T07:59:06+00:00",
-    "notified": false,
-    "price": 1300,
-    "title": "Elisabeth Boddaertstraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/elisabeth-boddaertstraat/room-2396846"
   },
   "kamernet:2397054": {
     "city": "Amsterdam",
@@ -1215,46 +1199,6 @@
     "title": "Dear becoming renter",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/wannepad/room-2403741"
   },
-  "kamernet:2403961": {
-    "city": "Amsterdam",
-    "first_seen": "2026-09-03T08:45:26+00:00",
-    "notified": false,
-    "price": 1000,
-    "title": "S. F. van Ossstraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/s-f-van-ossstraat/room-2403961"
-  },
-  "kamernet:2403970": {
-    "city": "Haarlem",
-    "first_seen": "2026-09-03T07:25:38+00:00",
-    "notified": true,
-    "price": 600,
-    "title": "Gemeubileerde kamer voor stagiair",
-    "url": "https://kamernet.nl/en/for-rent/room-haarlem/verspronckweg/room-2403970"
-  },
-  "kamernet:2403972": {
-    "city": "Nieuwegein",
-    "first_seen": "2026-09-03T07:44:10+00:00",
-    "notified": true,
-    "price": 540,
-    "title": "Grote kamer (34 m²) in relaxte woongroep",
-    "url": "https://kamernet.nl/en/for-rent/room-nieuwegein/bedumerschans/room-2403972"
-  },
-  "kamernet:2403976": {
-    "city": "Amsterdam",
-    "first_seen": "2026-09-03T07:25:38+00:00",
-    "notified": false,
-    "price": 999,
-    "title": "Erik de Roodestraat, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/erik-de-roodestraat/room-2403976"
-  },
-  "kamernet:2403982": {
-    "city": "Nieuwegein",
-    "first_seen": "2026-09-03T07:44:10+00:00",
-    "notified": true,
-    "price": 540,
-    "title": "Grote kamer (38 m²) in relaxte woongroep",
-    "url": "https://kamernet.nl/en/for-rent/room-nieuwegein/bedumerschans/room-2403982"
-  },
   "kamernet:2403983": {
     "city": "Amsterdam",
     "first_seen": "2026-09-04T07:51:11+00:00",
@@ -1262,54 +1206,6 @@
     "price": 840,
     "title": "Room in the top\\-floor apartment",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/geldersekade/room-2403983"
-  },
-  "kamernet:2403997": {
-    "city": "Amsterdam",
-    "first_seen": "2026-09-03T08:22:19+00:00",
-    "notified": false,
-    "price": 1200,
-    "title": "Robert Fruinlaan, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/robert-fruinlaan/room-2403997"
-  },
-  "kamernet:2404013": {
-    "city": "Amstelveen",
-    "first_seen": "2026-09-03T07:59:06+00:00",
-    "notified": true,
-    "price": 700,
-    "title": "Brink, Amstelveen",
-    "url": "https://kamernet.nl/en/for-rent/room-amstelveen/jupiter/room-2404013"
-  },
-  "kamernet:2404014": {
-    "city": "Utrecht",
-    "first_seen": "2026-09-02T23:31:30+00:00",
-    "notified": true,
-    "price": 750,
-    "title": "Shared Apartment for Sublet",
-    "url": "https://kamernet.nl/en/for-rent/room-utrecht/vechtplantsoen/room-2404014"
-  },
-  "kamernet:2404032": {
-    "city": "Amsterdam",
-    "first_seen": "2026-09-03T07:59:06+00:00",
-    "notified": false,
-    "price": 1240,
-    "title": "Postjesweg, Amsterdam",
-    "url": "https://kamernet.nl/en/for-rent/room-amsterdam/postjesweg/room-2404032"
-  },
-  "kamernet:2404044": {
-    "city": "Zaandam",
-    "first_seen": "2026-09-03T08:22:19+00:00",
-    "notified": false,
-    "price": 950,
-    "title": "H Gerhardstraat, Zaandam",
-    "url": "https://kamernet.nl/en/for-rent/room-zaandam/h-gerhardstraat/room-2404044"
-  },
-  "kamernet:2404048": {
-    "city": "Utrecht",
-    "first_seen": "2026-09-03T08:22:19+00:00",
-    "notified": true,
-    "price": 799,
-    "title": "gedeelde kamer",
-    "url": "https://kamernet.nl/en/for-rent/room-utrecht/lucasbolwerk/room-2404048"
   },
   "kamernet:2404084": {
     "city": "Utrecht",
@@ -21655,6 +21551,14 @@
     "title": "Obrechtstraat, Utrecht",
     "url": "https://kamernet.nl/en/for-rent/room-utrecht/obrechtstraat/room-2429150"
   },
+  "kamernet:2429153": {
+    "city": "Amstelveen",
+    "first_seen": "2027-01-01T09:35:40+00:00",
+    "notified": false,
+    "price": 890,
+    "title": "Camera Obscuralaan, Amstelveen",
+    "url": "https://kamernet.nl/en/for-rent/room-amstelveen/camera-obscuralaan/room-2429153"
+  },
   "kamernet:2429164": {
     "city": "Utrecht",
     "first_seen": "2026-12-31T14:26:52+00:00",
@@ -21694,5 +21598,13 @@
     "price": 850,
     "title": "Waldeck Pyrmontstraat, Haarlem",
     "url": "https://kamernet.nl/en/for-rent/room-haarlem/waldeck-pyrmontstraat/room-2429180"
+  },
+  "kamernet:2429203": {
+    "city": "Utrecht",
+    "first_seen": "2027-01-01T09:35:40+00:00",
+    "notified": false,
+    "price": 950,
+    "title": "Kardemomweg, Utrecht",
+    "url": "https://kamernet.nl/en/for-rent/room-utrecht/kardemomweg/room-2429203"
   }
 }
