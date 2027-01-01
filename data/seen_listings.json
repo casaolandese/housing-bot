@@ -21590,5 +21590,13 @@
     "price": 1100,
     "title": "Burgemeester Hogguerstraat, Amsterdam",
     "url": "https://kamernet.nl/en/for-rent/room-amsterdam/burgemeester-hogguerstraat/room-2429267"
+  },
+  "kamernet:2429331": {
+    "city": "Hoofddorp",
+    "first_seen": "2027-01-01T22:56:18+00:00",
+    "notified": false,
+    "price": 560,
+    "title": "Aletta Jacobsdreef, Hoofddorp",
+    "url": "https://kamernet.nl/en/for-rent/room-hoofddorp/aletta-jacobsdreef/room-2429331"
   }
 }
